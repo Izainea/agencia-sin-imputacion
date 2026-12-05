@@ -820,3 +820,10 @@ html.suave { scroll-behavior: smooth; }
 .selector-pc[aria-checked="true"] .pista { background: #CFBA97; }
 .selector-pc[aria-checked="true"] .perilla { left: 1.12rem; }
 .selector-pc:hover { opacity: 1; }
+
+
+/* Botón PC: verdadero o falso para la presentación corta */
+.pc-boton { display: inline-flex; align-items: center; gap: .45rem; margin-left: 1rem; padding: .22rem .6rem; border: 1px solid rgba(255,255,255,.45) !important; border-radius: .3rem; font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-decoration: none !important; color: #FCFBF8; }
+.pc-boton b { font-family: Consolas, "Courier New", monospace; font-weight: 700; padding: .05rem .4rem; border-radius: .2rem; background: rgba(255,255,255,.16); color: #DFE8EA; }
+.pc-boton[aria-checked="true"] b { background: #CFBA97; color: #142D3B; }
+.pc-boton:hover { border-color: #CFBA97 !important; }

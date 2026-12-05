@@ -48,13 +48,13 @@ def make_diagrams_20():
     d = Diagram("Validar es una sola cosa con tres condiciones")
     d.stack("res", 0, 0, 310, 268, "1 · Comprobar el resultado", [
         ("Que el resultado sea correcto", "Lo mide la ingeniería con tasas de acierto."),
-        ("Qué exige", "Un verificador externo.", "paper")])
+        ("En un RAG · exactitud", "Comparar con una respuesta de referencia.", "paper")])
     d.stack("proc", 345, 0, 310, 268, "2 · Establecer el proceso", [
         ("Que el proceso esté bien hecho", "Validar una interpretación no es verificarla (Ricœur)."),
-        ("Quién lo especifica", "La metodología cualitativa, paso a paso.", "paper")])
+        ("En un RAG · fidelidad", "Cada afirmación, respaldada por los pasajes.", "paper")])
     d.stack("autor", 690, 0, 310, 268, "3 · Responder por lo afirmado", [
         ("Que alguien responda", "Imputabilidad (Ricœur)."),
-        ("Ante quién", "Pretensiones de validez (Habermas) y answerability (Floridi).", "paper")])
+        ("En un RAG · nadie lo mide", "Responde quien firma lo que el sistema entregó.", "planned")])
     d.edge(310, 134, 343, 134); d.edge(655, 134, 688, 134)
     fila(d, 288, 118, [
         ("Un mismo concepto", "Las dos primeras condiciones no se sostienen sin la tercera.", "navy"),
@@ -183,42 +183,55 @@ def make_diagrams_20():
     d.note("Más que supervisión", "La supervisión llega al final. Aquí el investigador está antes y después.", 358, 52)
     ds["protesis"] = d
 
-    # 10 · Enfoque, prototipo y caso de prueba
-    d = Diagram("El enfoque, el prototipo y el caso de prueba")
-    d.zone("enfoque", 0, 0, 1000, 94, "Enfoque hermenéutico de explicar y comprender · cuatro momentos")
-    fila(d, 34, 52, [
+    # 10 · Enfoque y caso de prueba
+    d = Diagram("El enfoque y el caso de prueba")
+    d.zone("enfoque", 0, 0, 1000, 178, "Enfoque hermenéutico de explicar y comprender · cuatro momentos")
+    fila(d, 40, 124, [
         ("1 · Reconstrucción", "Entrega las categorías."),
-        ("2 · Tipología", "Ordena los criterios.", "paper"),
-        ("3 · Caso", "Observa la frontera."),
-        ("4 · Diseño conceptual", "Formula la prótesis.", "navy")], flechas=True, hueco=30, size=17, small=14.5, grupo="enfoque")
-    d.stack("entradas", 0, 104, 230, 160, "Entradas · las fija el investigador", [
-        ("Corpus y catálogo", "1.830 imágenes."),
-        ("Teoría inyectada", "Con una categoría de partida.", "paper")])
-    d.zone("arnes", 255, 104, 250, 108, "Arnés · configura por pasos")
-    d.box("arnes", 265, 138, 230, 66, "Seis pasos", "Cada uno con instrucción y esquema.", "ice", 17, 14.5)
-    d.edge(380, 212, 380, 222, False)
-    d.box("", 255, 222, 250, 42, "Modelo · servicio externo", "", "paper", 16, 14, True)
-    d.stack("registro", 530, 104, 230, 160, "Registro · lo que queda escrito", [
-        ("Traza de cada paso", ""),
-        ("Libro de códigos", "", "paper")])
-    d.box("", 785, 104, 215, 76, "Auditor", "Juzga solo con el registro.", "planned", 17, 14.5)
-    d.box("", 785, 188, 215, 76, "Investigador", "Lee, acepta o rechaza.", "navy", 17, 14.5)
-    d.edge(230, 158, 253, 158); d.edge(505, 158, 528, 158)
-    d.edge(760, 142, 783, 142); d.edge(760, 226, 783, 226)
-    d.zone("caso", 0, 274, 640, 136, "El caso de prueba · tres contrastes")
-    d.box("caso", 10, 308, 148, 94, "1.830 imágenes", "", "navy", 19, 14, True)
-    fila(d, 308, 94, [
-        ("Modelo frente a lectores locales", "", "planned"),
-        ("Con teoría y sin teoría", "", "planned"),
-        ("Español e inglés, exploratorio", "", "planned")], x0=166, ancho=464, hueco=8, size=16, grupo="caso")
-    d.zone("vive", 660, 274, 340, 136, "Dónde vive cada condición")
-    for i, (head, skin) in enumerate([("Comprobar · en ningún componente", "paper"),
-                                      ("Establecer · en el registro", "ice"),
-                                      ("Responder · en el investigador", "navy")]):
-        d.box("vive", 670, 308 + i * 32, 320, 28, head, "", skin, 15, 14)
+        ("2 · Tipología", "Entrega los criterios ordenados.", "paper"),
+        ("3 · Caso", "Entrega la frontera observada."),
+        ("4 · Diseño conceptual", "Formula la prótesis.", "navy")], flechas=True, hueco=30, size=20, small=16, grupo="enfoque")
+    d.zone("caso", 0, 198, 1000, 212, "El caso de prueba · tres contrastes")
+    d.box("caso", 10, 238, 230, 160, "1.830 imágenes", "Cultura visual del narcotráfico colombiano.", "navy", 22, 16)
+    fila(d, 238, 160, [
+        ("Modelo frente a lectores locales", "La comparación central.", "planned"),
+        ("Con teoría y sin teoría", "Separa lo que aporta el marco.", "planned"),
+        ("Español e inglés", "Exploratorio.", "planned")], x0=260, ancho=730, hueco=16, size=19, small=16, grupo="caso")
     ds["metodo"] = d
 
-    # 11 · Cronograma y capítulos
+    # 11 · Arquitectura del prototipo
+    d = Diagram("La arquitectura del prototipo")
+    capas = [
+        ("entradas", "Entradas · las fija el investigador", [
+            ("Corpus y catálogo", "1.830 imágenes catalogadas.", "ice"),
+            ("Teoría inyectada", "Teoría Fundamentada y análisis visual.", "ice")]),
+        ("arnes", "Arnés · orquesta el análisis paso a paso", [
+            ("Seis pasos", "Del microanálisis a la integración.", "ice"),
+            ("Criterios por paso", "Previsto en la tesis.", "planned"),
+            ("Modelo multimodal", "Servicio externo por API.", "paper")]),
+        ("registro", "Registro · lo que queda escrito", [
+            ("Traza de cada paso", "Descripción, códigos y memo.", "ice"),
+            ("Historial y libro de códigos", "Iteraciones y saturación.", "ice")]),
+        ("lectura", "Lectura · quién juzga y quién responde", [
+            ("Auditor", "Juzga solo con el registro. Previsto.", "planned"),
+            ("Investigador", "Lee, acepta o rechaza, y responde.", "navy")])]
+    for i, (nombre, titulo, cajas) in enumerate(capas):
+        y = i * 105
+        d.zone(nombre, 0, y, 720, 95, titulo)
+        fila(d, y + 34, 53, cajas, x0=10, ancho=700, hueco=24 if len(cajas) == 3 else 20,
+             flechas=(nombre == "arnes"), size=16.5, small=14, grupo=nombre)
+        if i:
+            d.edge(360, y - 10, 360, y - 1)
+    d.zone("vive", 740, 0, 260, 410, "Dónde vive cada condición")
+    for i, (head, body, skin) in enumerate([
+            ("Responder", "Fija entradas y teoría.", "navy"),
+            ("Comprobar", "En ningún componente.", "paper"),
+            ("Establecer", "En el registro.", "ice"),
+            ("Responder", "Asume el resultado.", "navy")]):
+        d.box("vive", 750, i * 105 + 34, 240, 53, head, body, skin, 16.5, 14)
+    ds["arquitectura"] = d
+
+    # 12 · Cronograma y capítulos
     d = Diagram("El cronograma y los seis capítulos")
     d.zone("crono", 0, 0, 1000, 168, "Dieciocho meses en tres semestres")
     fila(d, 34, 54, [
@@ -245,7 +258,7 @@ def make_diagrams_20():
 
 DIAGRAMAS_20 = make_diagrams_20()
 SLIDE_IDS_20 = ["portada", "problema", "tres-condiciones", "hipotesis", "campo", "categorias",
-                "agencia", "infortunios", "protesis", "metodo", "cierre-de-ruta", "cierre"]
+                "agencia", "infortunios", "protesis", "metodo", "arquitectura", "cierre-de-ruta", "cierre"]
 
 
 def retoques(target):

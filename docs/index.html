@@ -16,7 +16,7 @@
 <body>
 <a class="salto" href="#presentacion">Saltar a la presentación</a>
 <header class="barra">
-<nav class="sitio" aria-label="Sitio"><a href="index.html" aria-current="page">Presentación</a><a href="mapa.html">Mapa del campo</a><a href="jerarquia.html">Jerarquía de autores</a><a class="selector-pc" role="switch" aria-checked="false" href="corta.html" title="Presentación corta" aria-label="Presentación corta"><span class="pista" aria-hidden="true"><span class="perilla"></span></span>PC</a></nav>
+<nav class="sitio" aria-label="Sitio"><a href="index.html" aria-current="page">Presentación</a><a href="mapa.html">Mapa del campo</a><a href="jerarquia.html">Jerarquía de autores</a><a class="pc-boton" role="switch" aria-checked="false" href="corta.html" title="Presentación corta">PC <b>false</b></a></nav>
 <nav class="bloques" aria-label="Bloques de la presentación"><a href="#planteamiento" data-bloque="planteamiento">Planteamiento</a><a href="#justificacion" data-bloque="justificacion">Justificación, pregunta, objetivos e hipótesis</a><a href="#matriz-q" data-bloque="marco">Marco teórico</a><a href="#metodologia" data-bloque="metodologia">Metodología</a><a href="#cierre" data-bloque="cierre">Cierre</a></nav>
 <div class="util">
 <details class="indice" id="indice"><summary>Índice</summary>
@@ -29,45 +29,46 @@
 <ol>
 <li><a href="#planteamiento"><span>2</span>El problema de la validación epistémica</a></li>
 <li><a href="#tres-condiciones"><span>3</span>Validar es una sola cosa con tres condiciones</a></li>
+<li><a href="#ejemplo-rag"><span>4</span>El ejemplo de un sistema RAG</a></li>
 </ol>
 <p class="ind-b">Justificación, pregunta, objetivos e hipótesis</p>
 <ol>
-<li><a href="#justificacion"><span>4</span>Justificación</a></li>
-<li><a href="#pregunta"><span>5</span>Pregunta de investigación</a></li>
-<li><a href="#objetivos"><span>6</span>Cómo se articulan los objetivos</a></li>
-<li><a href="#hipotesis"><span>7</span>La hipótesis en dos partes</a></li>
-<li><a href="#que-la-pone-en-cuestion"><span>8</span>El ciclo del dato pone a prueba la hipótesis</a></li>
+<li><a href="#justificacion"><span>5</span>Justificación</a></li>
+<li><a href="#pregunta"><span>6</span>Pregunta de investigación</a></li>
+<li><a href="#objetivos"><span>7</span>Cómo se articulan los objetivos</a></li>
+<li><a href="#hipotesis"><span>8</span>La hipótesis en dos partes</a></li>
+<li><a href="#que-la-pone-en-cuestion"><span>9</span>El ciclo del dato pone a prueba la hipótesis</a></li>
 </ol>
 <p class="ind-b">Marco teórico</p>
 <ol>
-<li><a href="#matriz-q"><span>9</span>El estado del arte se leyó como tarea agéntica con la Matriz Q</a></li>
-<li><a href="#dialogo-base"><span>10</span>El diálogo base de Ricœur con Austin, Habermas y Floridi</a></li>
-<li><a href="#categorias"><span>11</span>Marco teórico en seis categorías</a></li>
-<li><a href="#agencia-sin-imputacion"><span>12</span>La agencia sin imputación es un arco que no se cierra</a></li>
-<li><a href="#por-que-no-responde"><span>13</span>Qué exige la imputabilidad</a></li>
-<li><a href="#quien-responde"><span>14</span>A quién se atribuye cada decisión</a></li>
-<li><a href="#infortunio-autoridad"><span>15</span>El infortunio de autoridad epistémica tiene dos dimensiones independientes</a></li>
-<li><a href="#infortunio-prefiguracion"><span>16</span>Contraste de las categorías sobre una misma imagen</a></li>
-<li><a href="#protesis"><span>17</span>Arquitectura de la prótesis hermenéutica</a></li>
-<li><a href="#atrofia-del-juicio"><span>18</span>Cómo detectar la atrofia del juicio</a></li>
+<li><a href="#matriz-q"><span>10</span>El estado del arte se leyó como tarea agéntica con la Matriz Q</a></li>
+<li><a href="#dialogo-base"><span>11</span>El diálogo base de Ricœur con Austin, Habermas y Floridi</a></li>
+<li><a href="#categorias"><span>12</span>Marco teórico en seis categorías</a></li>
+<li><a href="#agencia-sin-imputacion"><span>13</span>La agencia sin imputación es un arco que no se cierra</a></li>
+<li><a href="#por-que-no-responde"><span>14</span>Qué exige la imputabilidad</a></li>
+<li><a href="#quien-responde"><span>15</span>A quién se atribuye cada decisión</a></li>
+<li><a href="#infortunio-autoridad"><span>16</span>El infortunio de autoridad epistémica tiene dos dimensiones independientes</a></li>
+<li><a href="#infortunio-prefiguracion"><span>17</span>Contraste de las categorías sobre una misma imagen</a></li>
+<li><a href="#protesis"><span>18</span>Arquitectura de la prótesis hermenéutica</a></li>
+<li><a href="#atrofia-del-juicio"><span>19</span>Cómo detectar la atrofia del juicio</a></li>
 </ol>
 <p class="ind-b">Metodología</p>
 <ol>
-<li><a href="#metodologia"><span>19</span>Enfoque hermenéutico de explicar y comprender</a></li>
-<li><a href="#arquitectura"><span>20</span>El prototipo como caso de prueba</a></li>
-<li><a href="#caso-de-prueba"><span>21</span>Diseño de los tres contrastes empíricos</a></li>
-<li><a href="#cronograma"><span>22</span>Cronograma de investigación en dieciocho meses</a></li>
+<li><a href="#metodologia"><span>20</span>Enfoque hermenéutico de explicar y comprender</a></li>
+<li><a href="#arquitectura"><span>21</span>El prototipo como caso de prueba</a></li>
+<li><a href="#caso-de-prueba"><span>22</span>Diseño de los tres contrastes empíricos</a></li>
+<li><a href="#cronograma"><span>23</span>Cronograma de investigación en dieciocho meses</a></li>
 </ol>
 <p class="ind-b">Cierre</p>
 <ol>
-<li><a href="#capitulos"><span>23</span>La tesis en seis capítulos</a></li>
-<li><a href="#cierre"><span>24</span>Aportes esperados, límites y horizonte</a></li>
+<li><a href="#capitulos"><span>24</span>La tesis en seis capítulos</a></li>
+<li><a href="#cierre"><span>25</span>Aportes esperados, límites y horizonte</a></li>
 </ol>
 </div>
 </details>
-<p class="contador"><span class="vh">Sección </span><span id="cont-n">1</span> / 24</p>
+<p class="contador"><span class="vh">Sección </span><span id="cont-n">1</span> / 25</p>
 </div>
-<div class="progreso" id="progreso" role="progressbar" aria-label="Avance de la presentación" aria-valuemin="1" aria-valuemax="23" aria-valuenow="1"><span id="progreso-barra"></span></div>
+<div class="progreso" id="progreso" role="progressbar" aria-label="Avance de la presentación" aria-valuemin="1" aria-valuemax="25" aria-valuenow="1"><span id="progreso-barra"></span></div>
 </header>
 <main id="presentacion">
 
@@ -88,7 +89,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>1 / 24</p>
+<p class="num"><span class="vh">Sección </span>1 / 25</p>
 </div>
 </div>
 </section>
@@ -100,7 +101,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>2 / 24</p>
+<p class="num"><span class="vh">Sección </span>2 / 25</p>
 </div>
 </div>
 </section>
@@ -112,7 +113,19 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>3 / 24</p>
+<p class="num"><span class="vh">Sección </span>3 / 25</p>
+</div>
+</div>
+</section>
+
+<section class="slide" id="ejemplo-rag" data-bloque="planteamiento" aria-labelledby="t03b">
+<div class="lienzo">
+<div class="cab"><p class="bloque">Planteamiento</p><p class="hilo">¿Cómo se ve en la ingeniería?</p><h2 id="t03b">El ejemplo de un sistema RAG</h2></div>
+<div class="cuerpo"><div class="vx-frame"><div class="vx-stage tech-stage"><svg aria-hidden="true" class="vx-edges" viewBox="0 0 1000 410" preserveAspectRatio="none"><line x1="220" y1="64" x2="258" y2="64" stroke="#446477" stroke-width="2.8"/><polyline points="249.32,68.97 258.00,64.00 249.32,59.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="480" y1="64" x2="518" y2="64" stroke="#446477" stroke-width="2.8"/><polyline points="509.32,68.97 518.00,64.00 509.32,59.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="740" y1="64" x2="778" y2="64" stroke="#446477" stroke-width="2.8"/><polyline points="769.32,68.97 778.00,64.00 769.32,59.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="315" y1="215" x2="340" y2="215" stroke="#446477" stroke-width="2.8"/><polyline points="331.32,219.97 340.00,215.00 331.32,210.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="657" y1="215" x2="682" y2="215" stroke="#446477" stroke-width="2.8"/><polyline points="673.32,219.97 682.00,215.00 673.32,210.03" fill="none" stroke="#446477" stroke-width="2.8"/></svg><div class="vx-node" style="left:0%;top:1.95122%;width:22%;height:27.3171%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Pregunta</strong><span>Alguien consulta al asistente.</span></div><div class="vx-node" style="left:26%;top:1.95122%;width:22%;height:27.3171%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Recuperación</strong><span>El sistema busca pasajes en sus documentos.</span></div><div class="vx-node" style="left:52%;top:1.95122%;width:22%;height:27.3171%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Redacción</strong><span>El modelo escribe apoyado en esos pasajes.</span></div><div class="vx-node" style="left:78%;top:1.95122%;width:22%;height:27.3171%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Respuesta</strong><span>Llega con citas y forma de autoridad.</span></div><div class="vx-node" style="left:0%;top:36.5854%;width:31.5%;height:31.7073%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.55cqw;"><strong>Exactitud</strong><span>Compara la respuesta con una respuesta de referencia. Es comprobar.</span></div><div class="vx-node" style="left:34.2%;top:36.5854%;width:31.5%;height:31.7073%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.55cqw;"><strong>Fidelidad</strong><span>Revisa si cada afirmación está respaldada por los pasajes. Es establecer el proceso.</span></div><div class="vx-node vx-propuesto" style="left:68.4%;top:36.5854%;width:31.6%;height:31.7073%;--bg:#FBF7ED;--stroke:#9D794A;--fg:#233848;--head:1.9cqw;--small:1.55cqw;"><strong>¿Quién responde?</strong><span>Ninguna medida lo dice, si el pasaje no aplicaba al caso.</span></div><div class="vx-node vx-wide" style="left:0%;top:74.3902%;width:100%;height:23.4146%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:2cqw;--small:1.7cqw;"><strong>La tercera condición no la cumple el sistema</strong><span>La cumple quien firma lo que el asistente le entregó.</span></div></div></div></div>
+<div class="pie">
+
+<p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
+<p class="num"><span class="vh">Sección </span>4 / 25</p>
 </div>
 </div>
 </section>
@@ -132,7 +145,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>4 / 24</p>
+<p class="num"><span class="vh">Sección </span>5 / 25</p>
 </div>
 </div>
 </section>
@@ -152,7 +165,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>5 / 24</p>
+<p class="num"><span class="vh">Sección </span>6 / 25</p>
 </div>
 </div>
 </section>
@@ -164,7 +177,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>6 / 24</p>
+<p class="num"><span class="vh">Sección </span>7 / 25</p>
 </div>
 </div>
 </section>
@@ -176,7 +189,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>7 / 24</p>
+<p class="num"><span class="vh">Sección </span>8 / 25</p>
 </div>
 </div>
 </section>
@@ -188,7 +201,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>8 / 24</p>
+<p class="num"><span class="vh">Sección </span>9 / 25</p>
 </div>
 </div>
 </section>
@@ -216,7 +229,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>9 / 24</p>
+<p class="num"><span class="vh">Sección </span>10 / 25</p>
 </div>
 </div>
 </section>
@@ -237,7 +250,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>10 / 24</p>
+<p class="num"><span class="vh">Sección </span>11 / 25</p>
 </div>
 </div>
 </section>
@@ -260,7 +273,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>11 / 24</p>
+<p class="num"><span class="vh">Sección </span>12 / 25</p>
 </div>
 </div>
 </section>
@@ -272,7 +285,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>12 / 24</p>
+<p class="num"><span class="vh">Sección </span>13 / 25</p>
 </div>
 </div>
 </section>
@@ -284,7 +297,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>13 / 24</p>
+<p class="num"><span class="vh">Sección </span>14 / 25</p>
 </div>
 </div>
 </section>
@@ -296,7 +309,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>14 / 24</p>
+<p class="num"><span class="vh">Sección </span>15 / 25</p>
 </div>
 </div>
 </section>
@@ -330,7 +343,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>15 / 24</p>
+<p class="num"><span class="vh">Sección </span>16 / 25</p>
 </div>
 </div>
 </section>
@@ -342,7 +355,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>16 / 24</p>
+<p class="num"><span class="vh">Sección </span>17 / 25</p>
 </div>
 </div>
 </section>
@@ -354,7 +367,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>17 / 24</p>
+<p class="num"><span class="vh">Sección </span>18 / 25</p>
 </div>
 </div>
 </section>
@@ -366,7 +379,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>18 / 24</p>
+<p class="num"><span class="vh">Sección </span>19 / 25</p>
 </div>
 </div>
 </section>
@@ -396,7 +409,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>19 / 24</p>
+<p class="num"><span class="vh">Sección </span>20 / 25</p>
 </div>
 </div>
 </section>
@@ -447,7 +460,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>20 / 24</p>
+<p class="num"><span class="vh">Sección </span>21 / 25</p>
 </div>
 </div>
 </section>
@@ -459,7 +472,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>21 / 24</p>
+<p class="num"><span class="vh">Sección </span>22 / 25</p>
 </div>
 </div>
 </section>
@@ -498,7 +511,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>22 / 24</p>
+<p class="num"><span class="vh">Sección </span>23 / 25</p>
 </div>
 </div>
 </section>
@@ -510,7 +523,7 @@
 <div class="pie">
 
 <p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>23 / 24</p>
+<p class="num"><span class="vh">Sección </span>24 / 25</p>
 </div>
 </div>
 </section>
@@ -535,7 +548,7 @@
 <div class="pie">
 
 <p class="firma">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>24 / 24</p>
+<p class="num"><span class="vh">Sección </span>25 / 25</p>
 </div>
 </div>
 </section>

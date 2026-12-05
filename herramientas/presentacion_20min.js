@@ -36,7 +36,7 @@ function rule(slide, x, y, w, color = "96A9B0") {
   slide.addShape(pres.ShapeType.line, { x, y, w, h: 0, line: { color, width: 0.9 } });
 }
 const HILO = ["¿Cuál es el problema?", "¿Qué significa validar?", "¿Qué esperamos encontrar?", "¿Qué dice el campo?", "¿Con qué categorías?",
-  "¿Qué le falta al modelo?", "¿Qué acto resulta?", "¿Cómo se gobierna?", "¿Cómo se pone a prueba?", "¿Cómo se escribe y en cuánto tiempo?", "¿Qué queda?"];
+  "¿Qué le falta al modelo?", "¿Qué acto resulta?", "¿Cómo se gobierna?", "¿Cómo se pone a prueba?", "¿Con qué instrumento?", "¿Cómo se escribe y en cuánto tiempo?", "¿Qué queda?"];
 let hiloN = 0;
 function contentSlide(section) {
   const slide = pres.addSlide({ masterName: "content", sectionTitle: section });
@@ -99,7 +99,7 @@ label(s, "Carlos Isaac Zainea Maya", 0.74, 5.78, 6.25, 0.43, 20, { color: "FCFBF
 label(s, "Proyecto de tesis doctoral · Director: Juan Carlos Moreno Ortiz\nDoctorado en Filosofía · Universidad Santo Tomás\n5 de diciembre de 2026", 0.74, 6.27, 6.56, 0.87, 12.5, { color: "DFE8EA" });
 s.addNotes("Ilustración conceptual generada para la portada. Líneas regulares atraviesan dos planos transparentes y se convierten en una huella dactilar ocre. Abrir con el problema de la tesis: un modelo puede producir discurso con la forma de una aserción justificada. Distinguir la configuración de ese discurso, la validación de sus razones y la imputación de la afirmación. Introducir la tradición metodológica cualitativa como fuente de criterios.");
 
-// Versión de 20 minutos: diez diapositivas de contenido. Aquí solo van el título y las notas;
+// Versión de 20 minutos: once diapositivas de contenido. Aquí solo van el título y las notas;
 // la capa proyectada la dibuja esquemas_20min.py con el motor de esquemas.py.
 function diapositiva(seccion, titulo, notas) {
   const slide = contentSlide(seccion);
@@ -230,17 +230,13 @@ Es una apuesta que se puede comprobar. Si la codificación independiente del inv
 `);
 
 pres.addSection({ title: "Metodología" });
-// 10 Enfoque, prototipo y caso de prueba
-diapositiva("Metodología", "El enfoque, el prototipo y el caso de prueba", `
+// 10 Enfoque y caso de prueba
+diapositiva("Metodología", "El enfoque y el caso de prueba", `
 El enfoque es la dialéctica entre explicar y comprender (Ricœur), como regla de procedimiento. Se explica con operaciones que un tercero puede repetir. Se comprende lo que esa reconstrucción revela sobre la frontera entre configurar y validar.
 
 Cuatro momentos. Reconstrucción argumentativa (objetivos 1 a 3). Construcción de la tipología (objetivo 4). Caso de prueba (objetivo 5). Diseño conceptual (objetivo 6). Cada momento entrega algo al siguiente: las categorías pasan a la tipología, los criterios ordenados pasan al caso y la frontera observada pasa al concepto.
 
 Reglas de control. El orden de los criterios lo fijan terceros, antes del contraste. El caso no generaliza: pone a prueba la hipótesis. Un criterio solo se importa si puede especificarse sin referencia a los estados de un sujeto. Producir una interpretación y responder por ella no se confunden.
-
-El prototipo ya existe. El investigador fija las entradas: el corpus catalogado y la teoría que se inyecta en las instrucciones. El arnés orquesta el análisis en seis pasos, del microanálisis a la integración teórica. Cada paso es una instrucción con su esquema de respuesta. El modelo es un servicio externo. Todo lo que devuelve queda en el registro: la traza de cada paso, el historial y el libro de códigos. Lo previsto en la tesis, en línea punteada: asignar criterios a cada paso y un auditor que juzgue solo con el registro.
-
-Dónde vive cada condición. Comprobar no vive en ningún componente: en la interpretación no hay respuesta previa contra la cual comparar. Establecer vive en el registro, juzgado por el auditor, no en lo que el modelo dice de su propio razonamiento. Responder vive en el investigador, en los dos extremos. No se asume que el modelo razone: se llama razonamiento a la traza de pasos.
 
 El caso. El corpus tiene 1.830 imágenes de la cultura visual del narcotráfico colombiano: prensa, fotografías institucionales, retratos, escenas militares y materiales digitales. Están catalogadas con procedencia, derechos y sensibilidad. La unidad de análisis es la traza de cada paso.
 
@@ -249,7 +245,14 @@ Tres contrastes. Primero, el modelo frente a personas que conocen el contexto. L
 La hipótesis se corrobora si la estabilidad baja a medida que el criterio depende más del juicio situado.
 `);
 
-// 11 Cronograma y capítulos
+// 11 Arquitectura del prototipo
+diapositiva("Metodología", "La arquitectura del prototipo", `
+El prototipo ya existe. El investigador fija las entradas: el corpus catalogado y la teoría que se inyecta en las instrucciones. El arnés orquesta el análisis en seis pasos, del microanálisis a la integración teórica. Cada paso es una instrucción con su esquema de respuesta. El modelo es un servicio externo. Todo lo que devuelve queda en el registro: la traza de cada paso, el historial y el libro de códigos. Lo previsto en la tesis, en línea punteada: asignar criterios a cada paso y un auditor que juzgue solo con el registro.
+
+Dónde vive cada condición. Comprobar no vive en ningún componente: en la interpretación no hay respuesta previa contra la cual comparar. Establecer vive en el registro, juzgado por el auditor, no en lo que el modelo dice de su propio razonamiento. Responder vive en el investigador, en los dos extremos. No se asume que el modelo razone: se llama razonamiento a la traza de pasos.
+`);
+
+// 12 Cronograma y capítulos
 diapositiva("Metodología", "El cronograma y los seis capítulos", `
 El cronograma. Dieciocho meses en tres semestres. Hito 1, mes 7: capítulos 1 a 3 escritos y artículo base sometido. Hito 2, mes 13: tipología, capítulo 4 y contrastes empíricos terminados. Hito 3, mes 18: entrega de la versión final revisada.
 

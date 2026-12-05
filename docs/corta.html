@@ -4,219 +4,566 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Versión de veinte minutos</title>
-<meta name="description" content="Presentación del proyecto de tesis doctoral de Carlos Isaac Zainea Maya en el X Coloquio de Posgrados, 5 de diciembre de 2026.">
+<meta name="description" content="Presentación en veinte minutos del proyecto de tesis doctoral de Carlos Isaac Zainea Maya en el X Coloquio de Posgrados, 5 de diciembre de 2026.">
 <meta name="author" content="Carlos Isaac Zainea Maya">
-<meta name="theme-color" content="#416174">
+<meta name="theme-color" content="#142D3B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/estilos.css">
-<script>document.documentElement.className += " js";</script>
+<link rel="stylesheet" href="assets/corta.css">
+<script>document.documentElement.className += " js pasos";</script>
+<script src="assets/corta.js" defer></script>
 </head>
-<body>
-<a class="salto" href="#presentacion">Saltar a la presentación</a>
+<body data-tono="oscuro">
+<a class="salto" href="#portada">Saltar a la presentación</a>
 <header class="barra">
-<nav class="sitio" aria-label="Sitio"><a href="index.html" aria-current="page">Presentación</a><a href="mapa.html">Mapa del campo</a><a href="jerarquia.html">Jerarquía de autores</a><a class="selector-pc" role="switch" aria-checked="true" href="index.html" title="Presentación corta" aria-label="Presentación corta"><span class="pista" aria-hidden="true"><span class="perilla"></span></span>PC</a></nav>
-<nav class="bloques" aria-label="Bloques de la presentación"><a href="#problema" data-bloque="planteamiento">Planteamiento</a><a href="#hipotesis" data-bloque="justificacion">Hipótesis</a><a href="#campo" data-bloque="marco">Marco teórico</a><a href="#metodo" data-bloque="metodologia">Metodología</a><a href="#cierre" data-bloque="cierre">Cierre</a></nav>
+<nav class="sitio" aria-label="Sitio"><a href="index.html">Presentación</a><a href="mapa.html">Mapa del campo</a><a href="jerarquia.html">Jerarquía de autores</a></nav>
 <div class="util">
-<details class="indice" id="indice"><summary>Índice</summary>
-<div class="panel">
-<p class="ind-b">Apertura</p>
-<ol>
-<li><a href="#portada"><span>1</span>Portada</a></li>
-</ol>
-<p class="ind-b">Planteamiento</p>
-<ol>
-<li><a href="#problema"><span>2</span>El problema y la pregunta</a></li>
-<li><a href="#tres-condiciones"><span>3</span>Validar es una sola cosa con tres condiciones</a></li>
-</ol>
-<p class="ind-b">Hipótesis</p>
-<ol>
-<li><a href="#hipotesis"><span>4</span>La hipótesis y lo que la pondría en cuestión</a></li>
-</ol>
-<p class="ind-b">Marco teórico</p>
-<ol>
-<li><a href="#campo"><span>5</span>Cómo se leyó el campo y con quién dialoga la tesis</a></li>
-<li><a href="#categorias"><span>6</span>El marco teórico en seis categorías</a></li>
-<li><a href="#agencia"><span>7</span>Agencia sin imputación y quién responde</a></li>
-<li><a href="#infortunios"><span>8</span>Los dos infortunios</a></li>
-<li><a href="#protesis"><span>9</span>La prótesis hermenéutica y el cuidado del juicio</a></li>
-</ol>
-<p class="ind-b">Metodología</p>
-<ol>
-<li><a href="#metodo"><span>10</span>El enfoque, el prototipo y el caso de prueba</a></li>
-<li><a href="#cierre-de-ruta"><span>11</span>El cronograma y los seis capítulos</a></li>
-</ol>
-<p class="ind-b">Cierre</p>
-<ol>
-<li><a href="#cierre"><span>12</span>Aportes esperados, límites y horizonte</a></li>
-</ol>
+<a class="pc-boton" role="switch" aria-checked="true" href="index.html" title="Presentación corta">PC <b>true</b></a>
+<div class="avance" aria-hidden="true"><span class="hilo3"><i></i><i></i><i></i></span><span class="cuenta">1 / 12</span><span class="puntos"></span></div>
 </div>
-</details>
-<p class="contador"><span class="vh">Sección </span><span id="cont-n">1</span> / 12</p>
-</div>
-<div class="progreso" id="progreso" role="progressbar" aria-label="Avance de la presentación" aria-valuemin="1" aria-valuemax="12" aria-valuenow="1"><span id="progreso-barra"></span></div>
 </header>
+<p class="voz" id="voz" aria-live="polite"></p>
+
 <main id="presentacion">
 
-<section class="slide oscura" id="portada" data-bloque="apertura" aria-labelledby="t01">
-<div class="lienzo">
-<div class="cab"><p class="bloque">X Coloquio de Posgrados</p><h1 id="t01">Criterios de validación epistémica <em>de las agencias para el razonamiento artificial desde la hermenéutica de Ricœur</em></h1></div>
-<div class="cuerpo">
-<p class="problema-portada">¿Cuándo vale como conocimiento lo que producimos con un modelo de lenguaje y quién puede responder por ello?</p>
-<div class="argumento-portada"><h2>De la configuración a la imputación</h2><ol><li><strong>Configurar</strong><span>El modelo formula una interpretación y ofrece razones.</span></li><li><strong>Validar</strong><span>¿Qué criterios permiten juzgar si esas razones sostienen la interpretación?</span></li><li><strong>Responder</strong><span>¿Quién puede sostener, revisar o retirar lo afirmado ante otros?</span></li></ol></div>
-<div class="datos">
-<p><strong>Carlos Isaac Zainea Maya</strong></p>
-<p>Proyecto de tesis doctoral · Director: Juan Carlos Moreno Ortiz</p>
-<p>Doctorado en Filosofía · Universidad Santo Tomás</p>
-<p>5 de diciembre de 2026</p>
+<!-- 1 -->
+<section class="escena oscura portada" id="portada" data-abre="2" aria-labelledby="q-portada">
+<div class="cabeza">
+<p class="num">Proyecto de tesis doctoral en filosofía</p>
+<h1 class="pregunta" id="q-portada">Criterios de validación epistémica de las agencias para el razonamiento artificial desde la hermenéutica de Ricœur</h1>
+<p class="firma" data-paso="1" data-hasta="1"><b>Carlos Isaac Zainea Maya</b><span>Director: Juan Carlos Moreno Ortiz</span><span>Doctorado en Filosofía · Universidad Santo Tomás</span><span>5 de diciembre de 2026</span></p>
 </div>
-<a class="entrada" href="#problema">Comenzar la presentación <span aria-hidden="true">↓</span></a>
-</div>
-<div class="pie">
-
-<p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>1 / 12</p>
-</div>
-</div>
-</section>
-
-<section class="slide" id="problema" data-bloque="planteamiento" aria-labelledby="c02">
-<div class="lienzo">
-<div class="cab"><p class="bloque">Planteamiento</p><p class="hilo">¿Cuál es el problema?</p><h2 id="c02">El problema y la pregunta</h2></div>
-<div class="cuerpo"><div class="vx-frame"><div class="vx-stage tech-stage"><svg aria-hidden="true" class="vx-edges" viewBox="0 0 1000 410" preserveAspectRatio="none"><line x1="316.6666666666667" y1="76.0" x2="344.6666666666667" y2="76.0" stroke="#446477" stroke-width="2.8"/><polyline points="335.99,80.97 344.67,76.00 335.99,71.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="653.3333333333334" y1="76.0" x2="681.3333333333334" y2="76.0" stroke="#446477" stroke-width="2.8"/><polyline points="672.66,80.97 681.33,76.00 672.66,71.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="316.6666666666667" y1="349.0" x2="344.6666666666667" y2="349.0" stroke="#446477" stroke-width="2.8"/><polyline points="335.99,353.97 344.67,349.00 335.99,344.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="653.3333333333334" y1="349.0" x2="681.3333333333334" y2="349.0" stroke="#446477" stroke-width="2.8"/><polyline points="672.66,353.97 681.33,349.00 672.66,344.03" fill="none" stroke="#446477" stroke-width="2.8"/></svg><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:0%;width:100%;height:30.7317%;">El problema</h3><div class="vx-node" style="left:1%;top:8.53659%;width:30.6667%;height:20%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Configurar</strong><span>Los modelos ya producen discurso con forma de aserción justificada.</span></div><div class="vx-node" style="left:34.6667%;top:8.53659%;width:30.6667%;height:20%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Validar</strong><span>Nadie dice cuándo vale. Se trata de validez epistémica, no lógica.</span></div><div class="vx-node" style="left:68.3333%;top:8.53659%;width:30.6667%;height:20%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Responder</strong><span>¿Quién sostiene lo afirmado ante una comunidad?</span></div></div><div class="vx-node vx-wide" style="left:0%;top:34.1463%;width:100%;height:26.3415%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:2.1cqw;--small:1.8cqw;"><strong>¿Qué criterios permiten validar el conocimiento producido con un modelo de lenguaje?</strong><span>¿Cuáles puede cumplir el sistema y cuáles exigen a alguien que responda?</span></div><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:63.9024%;width:100%;height:36.0976%;">Los objetivos en tres etapas</h3><div class="vx-node" style="left:1%;top:72.439%;width:30.6667%;height:25.3659%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Reconstruir</strong><span>Objetivos 1 a 3. La validación, la agencia sin imputación y el acto del modelo.</span></div><div class="vx-node" style="left:34.6667%;top:72.439%;width:30.6667%;height:25.3659%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Construir y contrastar el criterio</strong><span>Objetivos 4 y 5. La tipología y el caso de prueba.</span></div><div class="vx-node" style="left:68.3333%;top:72.439%;width:30.6667%;height:25.3659%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Formular la prótesis</strong><span>Objetivo 6. Sus condiciones epistémicas, políticas y situadas.</span></div></div></div></div></div>
-<div class="pie">
-<p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>2 / 12</p>
-</div>
-</div>
-</section>
-
-<section class="slide" id="tres-condiciones" data-bloque="planteamiento" aria-labelledby="c03">
-<div class="lienzo">
-<div class="cab"><p class="bloque">Planteamiento</p><p class="hilo">¿Qué significa validar?</p><h2 id="c03">Validar es una sola cosa con tres condiciones</h2></div>
-<div class="cuerpo"><div class="vx-frame"><div class="vx-stage tech-stage"><svg aria-hidden="true" class="vx-edges" viewBox="0 0 1000 410" preserveAspectRatio="none"><line x1="310" y1="134" x2="343" y2="134" stroke="#446477" stroke-width="2.8"/><polyline points="334.32,138.97 343.00,134.00 334.32,129.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="655" y1="134" x2="688" y2="134" stroke="#446477" stroke-width="2.8"/><polyline points="679.32,138.97 688.00,134.00 679.32,129.03" fill="none" stroke="#446477" stroke-width="2.8"/></svg><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:0%;width:31%;height:65.3659%;">1 · Comprobar el resultado</h3><div class="vx-node" style="left:1%;top:8.53659%;width:29%;height:26.3415%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Que el resultado sea correcto</strong><span>Lo mide la ingeniería con tasas de acierto.</span></div><div class="vx-node" style="left:1%;top:36.5854%;width:29%;height:26.3415%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Qué exige</strong><span>Un verificador externo.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:34.5%;top:0%;width:31%;height:65.3659%;">2 · Establecer el proceso</h3><div class="vx-node" style="left:35.5%;top:8.53659%;width:29%;height:26.3415%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Que el proceso esté bien hecho</strong><span>Validar una interpretación no es verificarla (Ricœur).</span></div><div class="vx-node" style="left:35.5%;top:36.5854%;width:29%;height:26.3415%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Quién lo especifica</strong><span>La metodología cualitativa, paso a paso.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:69%;top:0%;width:31%;height:65.3659%;">3 · Responder por lo afirmado</h3><div class="vx-node" style="left:70%;top:8.53659%;width:29%;height:26.3415%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Que alguien responda</strong><span>Imputabilidad (Ricœur).</span></div><div class="vx-node" style="left:70%;top:36.5854%;width:29%;height:26.3415%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Ante quién</strong><span>Pretensiones de validez (Habermas) y answerability (Floridi).</span></div></div><div class="vx-node" style="left:0%;top:70.2439%;width:32%;height:28.7805%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:1.9cqw;--small:1.5cqw;"><strong>Un mismo concepto</strong><span>Las dos primeras condiciones no se sostienen sin la tercera.</span></div><div class="vx-node" style="left:34%;top:70.2439%;width:32%;height:28.7805%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Un modelo solo no valida</strong><span>La unidad de análisis es el conjunto de modelo e investigador.</span></div><div class="vx-node" style="left:68%;top:70.2439%;width:32%;height:28.7805%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>No falta un módulo, falta alguien</strong><span>En la tercera condición la ingeniería no puede avanzar.</span></div></div></div></div>
-<div class="pie">
-<p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>3 / 12</p>
-</div>
-</div>
-</section>
-
-<section class="slide" id="hipotesis" data-bloque="justificacion" aria-labelledby="c04">
-<div class="lienzo">
-<div class="cab"><p class="bloque">Hipótesis</p><p class="hilo">¿Qué esperamos encontrar?</p><h2 id="c04">La hipótesis y lo que la pondría en cuestión</h2></div>
-<div class="cuerpo"><div class="vx-frame"><div class="vx-stage tech-stage"><svg aria-hidden="true" class="vx-edges" viewBox="0 0 1000 410" preserveAspectRatio="none"><line x1="240" y1="198" x2="268" y2="198" stroke="#446477" stroke-width="2.8"/><polyline points="259.32,202.97 268.00,198.00 259.32,193.03" fill="none" stroke="#446477" stroke-width="2.8"/></svg><div class="vx-node vx-wide" style="left:0%;top:0%;width:100%;height:25.3659%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:2cqw;--small:1.7cqw;"><strong>La tradición cualitativa da los criterios para evaluar cómo interpreta un modelo.</strong><span>El modelo los cumple con más estabilidad cuanto más se juzgan desde el registro, y con menos cuanto más piden juicio situado.</span></div><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:28.7805%;width:24%;height:39.0244%;">Antes del contraste</h3><div class="vx-node" style="left:1%;top:37.3171%;width:22%;height:28.0488%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Prueba del auditor</strong><span>Terceros ordenan los criterios.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:27%;top:28.7805%;width:73%;height:39.0244%;">Tres regiones del criterio y su estabilidad esperada</h3><div class="vx-node" style="left:28%;top:37.3171%;width:22.8667%;height:28.0488%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Registro</strong><span>Basta la traza.<br>Mayor estabilidad.</span></div><div class="vx-node" style="left:52.0667%;top:37.3171%;width:22.8667%;height:28.0488%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Relación</strong><span>Pide fuentes independientes.<br>Estabilidad intermedia.</span></div><div class="vx-node" style="left:76.1333%;top:37.3171%;width:22.8667%;height:28.0488%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Posición</strong><span>Pide juicio situado.<br>Menor estabilidad.</span></div></div><div class="vx-node vx-propuesto" style="left:0%;top:71.2195%;width:49%;height:28.7805%;--bg:#FBF7ED;--stroke:#9D794A;--fg:#233848;--head:1.9cqw;--small:1.55cqw;"><strong>La hipótesis se debilita si</strong><span>en una serie de casos, evaluadores independientes encuentran igual estabilidad en los dos extremos.</span></div><div class="vx-node" style="left:51%;top:71.2195%;width:49%;height:28.7805%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:1.9cqw;--small:1.55cqw;"><strong>Dos capacidades distintas</strong><span>Producir una interpretación y responder por ella. La primera se contrasta. La segunda se argumenta.</span></div></div></div></div>
-<div class="pie">
-<p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>4 / 12</p>
-</div>
-</div>
-</section>
-
-<section class="slide" id="campo" data-bloque="marco" aria-labelledby="c05">
-<div class="lienzo">
-<div class="cab"><p class="bloque">Marco teórico</p><p class="hilo">¿Qué dice el campo?</p><h2 id="c05">Cómo se leyó el campo y con quién dialoga la tesis</h2></div>
-<div class="cuerpo"><div class="vx-frame"><div class="vx-stage tech-stage"><svg aria-hidden="true" class="vx-edges" viewBox="0 0 1000 410" preserveAspectRatio="none"></svg><div class="vx-node" style="left:0%;top:0%;width:33%;height:21.4634%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:2.4cqw;--small:1.7cqw;"><strong>105 trabajos en la matriz</strong><span>94 con veredicto. 62 citados.</span></div><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:23.9024%;width:33%;height:56.5854%;">Una tarea agéntica</h3><div class="vx-node" style="left:1%;top:32.439%;width:31%;height:14.065%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>El modelo configura</strong><span>Verifica y arma la matriz.</span></div><div class="vx-node" style="left:1%;top:48.2114%;width:31%;height:14.065%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>El autor valida y responde</strong><span>Fija preguntas y decide qué citar.</span></div><div class="vx-node" style="left:1%;top:63.9837%;width:31%;height:14.065%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>La IA como prótesis</strong><span>La misma metodología de la tesis.</span></div></div><div class="vx-node" style="left:12.4%;top:82.9268%;width:20.6%;height:17.0732%;--bg:transparent;--stroke:transparent;--fg:#233848;--head:1.6cqw;--small:1.4cqw;"><strong><a href="mapa.html">Explorar el mapa del campo</a> ↗</strong></div><div class="vx-group"><h3 class="vx-zone-title" style="left:36%;top:0%;width:64%;height:100%;">Jerarquía de autores</h3><div class="vx-node vx-center" style="left:51.5%;top:9.26829%;width:33%;height:11.2195%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:1.7cqw;--small:1.5cqw;"><strong>Núcleo · Ricœur</strong></div><div class="vx-node vx-center" style="left:41%;top:22.439%;width:54%;height:19.0244%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.7cqw;--small:1.5cqw;"><strong>Interlocutores · Austin, Habermas, Floridi</strong><span>El infortunio, las pretensiones de validez y el agente sin estados mentales.</span></div><div class="vx-node vx-center" style="left:40%;top:43.4146%;width:56%;height:14.6341%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.7cqw;--small:1.5cqw;"><strong>Apoyos de conceptos propios · Ihde y Fricker</strong><span>La prótesis y el infortunio de prefiguración.</span></div><div class="vx-node vx-center" style="left:39%;top:60%;width:58%;height:11.2195%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.7cqw;--small:1.5cqw;"><strong>Fuentes del criterio · tradición cualitativa</strong></div><div class="vx-node vx-center" style="left:38%;top:73.1707%;width:60%;height:11.2195%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.7cqw;--small:1.5cqw;"><strong>Campo en discusión · 50 trabajos, por pregunta</strong></div><div class="vx-node vx-center" style="left:37%;top:86.3415%;width:62%;height:11.2195%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.7cqw;--small:1.5cqw;"><strong>Trasfondo · 10 autores, citados en un punto</strong></div></div></div></div></div>
-<div class="pie">
-<p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>5 / 12</p>
-</div>
-</div>
-</section>
-
-<section class="slide" id="categorias" data-bloque="marco" aria-labelledby="c06">
-<div class="lienzo">
-<div class="cab"><p class="bloque">Marco teórico</p><p class="hilo">¿Con qué categorías?</p><h2 id="c06">El marco teórico en seis categorías</h2></div>
-<div class="cuerpo"><div class="vx-frame"><div class="vx-stage tech-stage"><svg aria-hidden="true" class="vx-edges" viewBox="0 0 1000 410" preserveAspectRatio="none"><line x1="310" y1="158" x2="343" y2="158" stroke="#446477" stroke-width="2.8"/><polyline points="334.32,162.97 343.00,158.00 334.32,153.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="655" y1="158" x2="688" y2="158" stroke="#446477" stroke-width="2.8"/><polyline points="679.32,162.97 688.00,158.00 679.32,153.03" fill="none" stroke="#446477" stroke-width="2.8"/></svg><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:0%;width:31%;height:77.0732%;">Qué falta</h3><div class="vx-node" style="left:1%;top:8.53659%;width:29%;height:32.1951%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Validación epistémica</strong><span>Cuándo una afirmación cuenta como conocimiento.</span></div><div class="vx-node" style="left:1%;top:42.439%;width:29%;height:32.1951%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Agencia sin imputación</strong><span>Configura y actúa, pero no puede ser tenido por autor.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:34.5%;top:0%;width:31%;height:77.0732%;">Qué acto resulta</h3><div class="vx-node" style="left:35.5%;top:8.53659%;width:29%;height:32.1951%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Infortunio de autoridad epistémica</strong><span>Una aserción fundamentada que nadie puede sostener.</span></div><div class="vx-node" style="left:35.5%;top:42.439%;width:29%;height:32.1951%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Infortunio de prefiguración</strong><span>Interpretar a una comunidad desde un fondo ajeno.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:69%;top:0%;width:31%;height:77.0732%;">Cómo se gobierna</h3><div class="vx-node" style="left:70%;top:8.53659%;width:29%;height:32.1951%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Criterio de validación</strong><span>Dice cuándo un paso se hizo bien.</span></div><div class="vx-node" style="left:70%;top:42.439%;width:29%;height:32.1951%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Prótesis hermenéutica</strong><span>Modelo, arnés e investigador. El investigador responde.</span></div></div><div class="vx-node vx-wide" style="left:0%;top:81.4634%;width:100%;height:17.561%;--bg:transparent;--stroke:transparent;--fg:#233848;--head:1.8cqw;--small:1.5cqw;"><strong>Cuatro categorías son propias</strong><span>La agencia sin imputación, los dos infortunios y la prótesis hermenéutica.</span></div></div></div></div>
-<div class="pie">
-<p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>6 / 12</p>
-</div>
-</div>
-</section>
-
-<section class="slide" id="agencia" data-bloque="marco" aria-labelledby="c07">
-<div class="lienzo">
-<div class="cab"><p class="bloque">Marco teórico</p><p class="hilo">¿Qué le falta al modelo?</p><h2 id="c07">Agencia sin imputación y quién responde</h2></div>
-<div class="cuerpo"><div class="vx-frame"><div class="vx-stage tech-stage"><svg aria-hidden="true" class="vx-edges" viewBox="0 0 1000 410" preserveAspectRatio="none"><line x1="316.6666666666667" y1="74.0" x2="344.6666666666667" y2="74.0" stroke="#446477" stroke-width="2.8"/><polyline points="335.99,78.97 344.67,74.00 335.99,69.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="653.3333333333334" y1="74.0" x2="681.3333333333334" y2="74.0" stroke="#446477" stroke-width="2.8"/><polyline points="672.66,78.97 681.33,74.00 672.66,69.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="310" y1="272" x2="343" y2="272" stroke="#446477" stroke-width="2.8"/><polyline points="334.32,276.97 343.00,272.00 334.32,267.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="655" y1="272" x2="688" y2="272" stroke="#446477" stroke-width="2.8"/><polyline points="679.32,276.97 688.00,272.00 679.32,267.03" fill="none" stroke="#446477" stroke-width="2.8"/></svg><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:0%;width:100%;height:29.7561%;">El modelo leído con la triple mímesis</h3><div class="vx-node" style="left:1%;top:8.53659%;width:30.6667%;height:19.0244%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Mímesis I · Prefiguración</strong><span>Le es ajena. Su corpus es de otros.</span></div><div class="vx-node" style="left:34.6667%;top:8.53659%;width:30.6667%;height:19.0244%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:1.9cqw;--small:1.5cqw;"><strong>Mímesis II · Configuración</strong><span>El modelo la habita.</span></div><div class="vx-node" style="left:68.3333%;top:8.53659%;width:30.6667%;height:19.0244%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Mímesis III · Refiguración</strong><span>Es del lector, que aquí es el investigador.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:32.6829%;width:31%;height:67.3171%;">El puente es la identidad narrativa</h3><div class="vx-node" style="left:1%;top:41.2195%;width:29%;height:17.6423%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Quién es imputable</strong><span>Quien recibe de vuelta lo que configuró.</span></div><div class="vx-node" style="left:1%;top:60.5691%;width:29%;height:17.6423%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Al modelo no le vuelve nada</strong><span>Cada respuesta es una configuración nueva.</span></div><div class="vx-node" style="left:1%;top:79.9187%;width:29%;height:17.6423%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:1.9cqw;--small:1.5cqw;"><strong>Rastreabilidad sí</strong><span>Imputabilidad no.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:34.5%;top:32.6829%;width:31%;height:67.3171%;">Responder exige</h3><div class="vx-node" style="left:35.5%;top:41.2195%;width:29%;height:12.8049%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Permanecer</strong><span>Sostener mañana lo dicho hoy.</span></div><div class="vx-node" style="left:35.5%;top:55.7317%;width:29%;height:12.8049%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Tener algo que perder</strong><span>Crédito, sanción, lugar.</span></div><div class="vx-node" style="left:35.5%;top:70.2439%;width:29%;height:12.8049%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Ser reconocido</strong><span>Una comunidad le pide cuentas.</span></div><div class="vx-node vx-propuesto" style="left:35.5%;top:84.7561%;width:29%;height:12.8049%;--bg:#FBF7ED;--stroke:#9D794A;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Tesis condicional</strong><span>Quien las cumpla sería imputable.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:69%;top:32.6829%;width:31%;height:67.3171%;">La imputación se desplaza</h3><div class="vx-node" style="left:70%;top:41.2195%;width:29%;height:17.6423%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>El investigador</strong><span>Por lo que afirma con el modelo.</span></div><div class="vx-node" style="left:70%;top:60.5691%;width:29%;height:17.6423%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>La institución</strong><span>Por adoptarlo y certificar.</span></div><div class="vx-node" style="left:70%;top:79.9187%;width:29%;height:17.6423%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>La empresa</strong><span>Por un producto que habla con autoridad.</span></div></div></div></div></div>
-<div class="pie">
-<p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>7 / 12</p>
-</div>
-</div>
-</section>
-
-<section class="slide" id="infortunios" data-bloque="marco" aria-labelledby="c08">
-<div class="lienzo">
-<div class="cab"><p class="bloque">Marco teórico</p><p class="hilo">¿Qué acto resulta?</p><h2 id="c08">Los dos infortunios</h2></div>
-<div class="cuerpo"><div class="vx-frame"><div class="vx-stage tech-stage"><svg aria-hidden="true" class="vx-edges" viewBox="0 0 1000 410" preserveAspectRatio="none"></svg><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:0%;width:61%;height:100%;">Infortunio de autoridad epistémica · dos ejes independientes</h3><div class="vx-node vx-center" style="left:16%;top:8.29268%;width:21.5%;height:8.29268%;--bg:transparent;--stroke:transparent;--fg:#233848;--head:1.6cqw;--small:1.4cqw;"><strong>Contenido verdadero</strong></div><div class="vx-node vx-center" style="left:38.5%;top:8.29268%;width:21.5%;height:8.29268%;--bg:transparent;--stroke:transparent;--fg:#233848;--head:1.6cqw;--small:1.4cqw;"><strong>Contenido falso</strong></div><div class="vx-node" style="left:0.6%;top:17.0732%;width:15.2%;height:28.7805%;--bg:transparent;--stroke:transparent;--fg:#233848;--head:1.6cqw;--small:1.4cqw;"><strong>Acto afortunado</strong><span>Hay quien lo sostiene.</span></div><div class="vx-node" style="left:0.6%;top:47.8049%;width:15.2%;height:28.7805%;--bg:transparent;--stroke:transparent;--fg:#233848;--head:1.6cqw;--small:1.4cqw;"><strong>Acto infortunado</strong><span>Nadie lo sostiene.</span></div><div class="vx-node" style="left:16%;top:17.0732%;width:21.5%;height:28.7805%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.8cqw;--small:1.5cqw;"><strong>Aserción lograda</strong><span>Alguien afirma, acierta y responde.</span></div><div class="vx-node" style="left:38.5%;top:17.0732%;width:21.5%;height:28.7805%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.8cqw;--small:1.5cqw;"><strong>Error de quien responde</strong><span>Se equivoca y se le piden cuentas.</span></div><div class="vx-node" style="left:16%;top:47.8049%;width:21.5%;height:28.7805%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:1.8cqw;--small:1.5cqw;"><strong>Acierto del modelo</strong><span>Correcto, pero nadie lo sostiene.</span></div><div class="vx-node" style="left:38.5%;top:47.8049%;width:21.5%;height:28.7805%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:1.8cqw;--small:1.5cqw;"><strong>Lo que se llama alucinación</strong><span>El único caso que se nota.</span></div><div class="vx-node" style="left:0.6%;top:78.5366%;width:59.8%;height:19.5122%;--bg:transparent;--stroke:transparent;--fg:#233848;--head:1.7cqw;--small:1.5cqw;"><strong>Toda salida del modelo está en la fila de abajo</strong><span>El infortunio nombra la fila entera. La alucinación, un solo caso.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:64%;top:0%;width:36%;height:100%;">Infortunio de prefiguración</h3><div class="vx-node" style="left:65%;top:8.53659%;width:34%;height:20.9756%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Qué es</strong><span>Interpretar el material de una comunidad desde un fondo ajeno.</span></div><div class="vx-node" style="left:65%;top:31.2195%;width:34%;height:20.9756%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Quién es la agraviada</strong><span>Esa comunidad, que conoce su propia experiencia.</span></div><div class="vx-node" style="left:65%;top:53.9024%;width:34%;height:20.9756%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>No es un sesgo</strong><span>No hay valor correcto fuera de cómo ella se entiende.</span></div><div class="vx-node vx-propuesto" style="left:65%;top:76.5854%;width:34%;height:20.9756%;--bg:#FBF7ED;--stroke:#9D794A;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Cómo se mide</strong><span>Comparando con personas que conocen el contexto.</span></div></div></div></div></div>
-<div class="pie">
-<p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>8 / 12</p>
-</div>
-</div>
-</section>
-
-<section class="slide" id="protesis" data-bloque="marco" aria-labelledby="c09">
-<div class="lienzo">
-<div class="cab"><p class="bloque">Marco teórico</p><p class="hilo">¿Cómo se gobierna?</p><h2 id="c09">La prótesis hermenéutica y el cuidado del juicio</h2></div>
-<div class="cuerpo"><div class="vx-frame"><div class="vx-stage tech-stage"><svg aria-hidden="true" class="vx-edges" viewBox="0 0 1000 410" preserveAspectRatio="none"><line x1="300" y1="96" x2="338" y2="96" stroke="#446477" stroke-width="2.8"/><polyline points="329.32,100.97 338.00,96.00 329.32,91.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="660" y1="96" x2="698" y2="96" stroke="#446477" stroke-width="2.8"/><polyline points="689.32,100.97 698.00,96.00 689.32,91.03" fill="none" stroke="#446477" stroke-width="2.8"/></svg><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:0%;width:30%;height:46.8293%;">Investigador · primer extremo del arco</h3><div class="vx-node" style="left:1%;top:8.53659%;width:28%;height:17.0732%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Precomprensión</strong><span>Conoce el contexto.</span></div><div class="vx-node" style="left:1%;top:27.3171%;width:28%;height:17.0732%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Marco</strong><span>Fija la pregunta y las categorías.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:34%;top:0%;width:32%;height:46.8293%;">Modelo con arnés · prótesis del investigador</h3><div class="vx-node" style="left:35%;top:8.53659%;width:30%;height:17.0732%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:1.9cqw;--small:1.5cqw;"><strong>Configura</strong><span>Recorre un corpus inabarcable.</span></div><div class="vx-node" style="left:35%;top:27.3171%;width:30%;height:17.0732%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Registra</strong><span>Deja escrito cada paso.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:70%;top:0%;width:30%;height:46.8293%;">Investigador · segundo extremo del arco</h3><div class="vx-node" style="left:71%;top:8.53659%;width:28%;height:17.0732%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Valida</strong><span>Lee en vez de creer.</span></div><div class="vx-node" style="left:71%;top:27.3171%;width:28%;height:17.0732%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Responde</strong><span>Sostiene lo que presenta.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:49.7561%;width:100%;height:36.0976%;">Contra la atrofia del juicio</h3><div class="vx-node" style="left:1%;top:58.2927%;width:23.45%;height:25.3659%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Codificar a ciegas</strong><span>Antes de ver la salida del modelo.</span></div><div class="vx-node" style="left:25.85%;top:58.2927%;width:23.45%;height:25.3659%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Justificar</strong><span>Cada aceptación o rechazo, por escrito.</span></div><div class="vx-node" style="left:50.7%;top:58.2927%;width:23.45%;height:25.3659%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Buscar el caso negativo</strong><span>La imagen que la categoría no explica.</span></div><div class="vx-node vx-propuesto" style="left:75.55%;top:58.2927%;width:23.45%;height:25.3659%;--bg:#FBF7ED;--stroke:#9D794A;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>La atrofia se mide</strong><span>Si su codificación se va pareciendo a la del modelo.</span></div></div><div class="vx-node vx-wide" style="left:0%;top:87.3171%;width:100%;height:12.6829%;--bg:transparent;--stroke:transparent;--fg:#233848;--head:1.8cqw;--small:1.5cqw;"><strong>Más que supervisión</strong><span>La supervisión llega al final. Aquí el investigador está antes y después.</span></div></div></div></div>
-<div class="pie">
-<p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>9 / 12</p>
-</div>
-</div>
-</section>
-
-<section class="slide" id="metodo" data-bloque="metodologia" aria-labelledby="c10">
-<div class="lienzo">
-<div class="cab"><p class="bloque">Metodología</p><p class="hilo">¿Cómo se pone a prueba?</p><h2 id="c10">El enfoque, el prototipo y el caso de prueba</h2></div>
-<div class="cuerpo"><div class="vx-frame"><div class="vx-stage tech-stage"><svg aria-hidden="true" class="vx-edges" viewBox="0 0 1000 410" preserveAspectRatio="none"><line x1="232.5" y1="60.0" x2="260.5" y2="60.0" stroke="#446477" stroke-width="2.8"/><polyline points="251.82,64.97 260.50,60.00 251.82,55.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="485.0" y1="60.0" x2="513.0" y2="60.0" stroke="#446477" stroke-width="2.8"/><polyline points="504.32,64.97 513.00,60.00 504.32,55.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="737.5" y1="60.0" x2="765.5" y2="60.0" stroke="#446477" stroke-width="2.8"/><polyline points="756.82,64.97 765.50,60.00 756.82,55.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="380" y1="212" x2="380" y2="222" stroke="#446477" stroke-width="2.8"/><line x1="230" y1="158" x2="253" y2="158" stroke="#446477" stroke-width="2.8"/><polyline points="244.32,162.97 253.00,158.00 244.32,153.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="505" y1="158" x2="528" y2="158" stroke="#446477" stroke-width="2.8"/><polyline points="519.32,162.97 528.00,158.00 519.32,153.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="760" y1="142" x2="783" y2="142" stroke="#446477" stroke-width="2.8"/><polyline points="774.32,146.97 783.00,142.00 774.32,137.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="760" y1="226" x2="783" y2="226" stroke="#446477" stroke-width="2.8"/><polyline points="774.32,230.97 783.00,226.00 774.32,221.03" fill="none" stroke="#446477" stroke-width="2.8"/></svg><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:0%;width:100%;height:22.9268%;">Enfoque hermenéutico de explicar y comprender · cuatro momentos</h3><div class="vx-node" style="left:1%;top:8.29268%;width:22.25%;height:12.6829%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>1 · Reconstrucción</strong><span>Entrega las categorías.</span></div><div class="vx-node" style="left:26.25%;top:8.29268%;width:22.25%;height:12.6829%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>2 · Tipología</strong><span>Ordena los criterios.</span></div><div class="vx-node" style="left:51.5%;top:8.29268%;width:22.25%;height:12.6829%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>3 · Caso</strong><span>Observa la frontera.</span></div><div class="vx-node" style="left:76.75%;top:8.29268%;width:22.25%;height:12.6829%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:1.7cqw;--small:1.45cqw;"><strong>4 · Diseño conceptual</strong><span>Formula la prótesis.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:25.3659%;width:23%;height:39.0244%;">Entradas · las fija el investigador</h3><div class="vx-node" style="left:1%;top:33.9024%;width:21%;height:13.1707%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Corpus y catálogo</strong><span>1.830 imágenes.</span></div><div class="vx-node" style="left:1%;top:48.7805%;width:21%;height:13.1707%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Teoría inyectada</strong><span>Con una categoría de partida.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:25.5%;top:25.3659%;width:25%;height:26.3415%;">Arnés · configura por pasos</h3><div class="vx-node" style="left:26.5%;top:33.6585%;width:23%;height:16.0976%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>Seis pasos</strong><span>Cada uno con instrucción y esquema.</span></div></div><div class="vx-node vx-center" style="left:25.5%;top:54.1463%;width:25%;height:10.2439%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.6cqw;--small:1.4cqw;"><strong>Modelo · servicio externo</strong></div><div class="vx-group"><h3 class="vx-zone-title" style="left:53%;top:25.3659%;width:23%;height:39.0244%;">Registro · lo que queda escrito</h3><div class="vx-node" style="left:54%;top:33.9024%;width:21%;height:13.1707%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Traza de cada paso</strong></div><div class="vx-node" style="left:54%;top:48.7805%;width:21%;height:13.1707%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.9cqw;--small:1.5cqw;"><strong>Libro de códigos</strong></div></div><div class="vx-node vx-propuesto" style="left:78.5%;top:25.3659%;width:21.5%;height:18.5366%;--bg:#FBF7ED;--stroke:#9D794A;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>Auditor</strong><span>Juzga solo con el registro.</span></div><div class="vx-node" style="left:78.5%;top:45.8537%;width:21.5%;height:18.5366%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:1.7cqw;--small:1.45cqw;"><strong>Investigador</strong><span>Lee, acepta o rechaza.</span></div><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:66.8293%;width:64%;height:33.1707%;">El caso de prueba · tres contrastes</h3><div class="vx-node vx-center" style="left:1%;top:75.122%;width:14.8%;height:22.9268%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:1.9cqw;--small:1.4cqw;"><strong>1.830 imágenes</strong></div><div class="vx-node vx-propuesto" style="left:16.6%;top:75.122%;width:14.9333%;height:22.9268%;--bg:#FBF7ED;--stroke:#9D794A;--fg:#233848;--head:1.6cqw;--small:1.5cqw;"><strong>Modelo frente a lectores locales</strong></div><div class="vx-node vx-propuesto" style="left:32.3333%;top:75.122%;width:14.9333%;height:22.9268%;--bg:#FBF7ED;--stroke:#9D794A;--fg:#233848;--head:1.6cqw;--small:1.5cqw;"><strong>Con teoría y sin teoría</strong></div><div class="vx-node vx-propuesto" style="left:48.0667%;top:75.122%;width:14.9333%;height:22.9268%;--bg:#FBF7ED;--stroke:#9D794A;--fg:#233848;--head:1.6cqw;--small:1.5cqw;"><strong>Español e inglés, exploratorio</strong></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:66%;top:66.8293%;width:34%;height:33.1707%;">Dónde vive cada condición</h3><div class="vx-node" style="left:67%;top:75.122%;width:32%;height:6.82927%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.5cqw;--small:1.4cqw;"><strong>Comprobar · en ningún componente</strong></div><div class="vx-node" style="left:67%;top:82.9268%;width:32%;height:6.82927%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.5cqw;--small:1.4cqw;"><strong>Establecer · en el registro</strong></div><div class="vx-node" style="left:67%;top:90.7317%;width:32%;height:6.82927%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:1.5cqw;--small:1.4cqw;"><strong>Responder · en el investigador</strong></div></div></div></div></div>
-<div class="pie">
-<p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>10 / 12</p>
-</div>
-</div>
-</section>
-
-<section class="slide" id="cierre-de-ruta" data-bloque="metodologia" aria-labelledby="c11">
-<div class="lienzo">
-<div class="cab"><p class="bloque">Metodología</p><p class="hilo">¿Cómo se escribe y en cuánto tiempo?</p><h2 id="c11">El cronograma y los seis capítulos</h2></div>
-<div class="cuerpo"><div class="vx-frame"><div class="vx-stage tech-stage"><svg aria-hidden="true" class="vx-edges" viewBox="0 0 1000 410" preserveAspectRatio="none"><line x1="316.6666666666667" y1="61.0" x2="344.6666666666667" y2="61.0" stroke="#446477" stroke-width="2.8"/><polyline points="335.99,65.97 344.67,61.00 335.99,56.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="653.3333333333334" y1="61.0" x2="681.3333333333334" y2="61.0" stroke="#446477" stroke-width="2.8"/><polyline points="672.66,65.97 681.33,61.00 672.66,56.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="316.6666666666667" y1="256.0" x2="344.6666666666667" y2="256.0" stroke="#446477" stroke-width="2.8"/><polyline points="335.99,260.97 344.67,256.00 335.99,251.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="653.3333333333334" y1="256.0" x2="681.3333333333334" y2="256.0" stroke="#446477" stroke-width="2.8"/><polyline points="672.66,260.97 681.33,256.00 672.66,251.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="316.6666666666667" y1="360.0" x2="344.6666666666667" y2="360.0" stroke="#446477" stroke-width="2.8"/><polyline points="335.99,364.97 344.67,360.00 335.99,355.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="653.3333333333334" y1="360.0" x2="681.3333333333334" y2="360.0" stroke="#446477" stroke-width="2.8"/><polyline points="672.66,364.97 681.33,360.00 672.66,355.03" fill="none" stroke="#446477" stroke-width="2.8"/><line x1="835" y1="300" x2="835" y2="308" stroke="#446477" stroke-width="2.8"/><line x1="835" y1="308" x2="165" y2="308" stroke="#446477" stroke-width="2.8"/><line x1="165" y1="308" x2="165" y2="314" stroke="#446477" stroke-width="2.8"/><polyline points="160.03,305.32 165.00,314.00 169.97,305.32" fill="none" stroke="#446477" stroke-width="2.8"/></svg><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:0%;width:100%;height:40.9756%;">Dieciocho meses en tres semestres</h3><div class="vx-node" style="left:1%;top:8.29268%;width:30.6667%;height:13.1707%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>Semestre 1</strong><span>Capítulos 1 a 3 y aval ético.</span></div><div class="vx-node" style="left:34.6667%;top:8.29268%;width:30.6667%;height:13.1707%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>Semestre 2</strong><span>Tipología, capítulo 4 y contrastes.</span></div><div class="vx-node" style="left:68.3333%;top:8.29268%;width:30.6667%;height:13.1707%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>Semestre 3</strong><span>Capítulos 5 y 6, revisión y entrega.</span></div><div class="vx-node" style="left:1%;top:22.9268%;width:30.6667%;height:16.0976%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>Hito 1 · mes 7</strong><span>Capítulos 1 a 3 escritos y artículo base sometido.</span></div><div class="vx-node" style="left:34.6667%;top:22.9268%;width:30.6667%;height:16.0976%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>Hito 2 · mes 13</strong><span>Tipología, capítulo 4 y contrastes terminados.</span></div><div class="vx-node" style="left:68.3333%;top:22.9268%;width:30.6667%;height:16.0976%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:1.7cqw;--small:1.45cqw;"><strong>Hito 3 · mes 18</strong><span>Entrega de la versión final revisada.</span></div></div><div class="vx-group"><h3 class="vx-zone-title" style="left:0%;top:43.4146%;width:100%;height:56.5854%;">La tesis en seis capítulos · cada uno es condición del siguiente</h3><div class="vx-node" style="left:1%;top:51.7073%;width:30.6667%;height:21.4634%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>1 · Del bloqueo ontológico a la validación</strong><span>No comprender no impide valer.</span></div><div class="vx-node" style="left:34.6667%;top:51.7073%;width:30.6667%;height:21.4634%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>2 · Configurar sin refigurar</strong><span>Triple mímesis y agencia sin imputación.</span></div><div class="vx-node" style="left:68.3333%;top:51.7073%;width:30.6667%;height:21.4634%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>3 · Infortunios de autoridad epistémica</strong><span>El acto del modelo.</span></div><div class="vx-node" style="left:1%;top:77.0732%;width:30.6667%;height:21.4634%;--bg:#FFFFFF;--stroke:#CED9DC;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>4 · Criterios sin sujeto</strong><span>La tipología y la prueba del auditor.</span></div><div class="vx-node" style="left:34.6667%;top:77.0732%;width:30.6667%;height:21.4634%;--bg:#E8EEF0;--stroke:#E8EEF0;--fg:#233848;--head:1.7cqw;--small:1.45cqw;"><strong>5 · El andamiaje a prueba</strong><span>Prototipo, corpus y tres contrastes.</span></div><div class="vx-node" style="left:68.3333%;top:77.0732%;width:30.6667%;height:21.4634%;--bg:#233848;--stroke:#233848;--fg:#FFFFFF;--head:1.7cqw;--small:1.45cqw;"><strong>6 · La prótesis hermenéutica</strong><span>El concepto y sus condiciones.</span></div></div></div></div></div>
-<div class="pie">
-<p class="firma" aria-hidden="true">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>11 / 12</p>
-</div>
-</div>
-</section>
-
-<section class="slide" id="cierre" data-bloque="cierre" aria-labelledby="t23">
-<div class="lienzo">
-<div class="cab"><p class="bloque">Cierre</p><p class="hilo">¿Qué queda?</p><h2 id="t23">Aportes esperados, límites y horizonte</h2></div>
-<div class="cuerpo">
-<div class="aportes">
-<p class="rotulo-f">Tres aportes teórico-metodológicos</p>
-<ol class="g3">
-<li class="tarjeta"><div class="tope"><span class="nc" aria-hidden="true">1</span><h3>Una tipología de criterios de validación</h3></div><p class="menor">Clasifica por tipo lógico lo que la tradición cualitativa exige a una interpretación. El campo mide acuerdo y no tiene este instrumento.</p></li>
-<li class="tarjeta"><div class="tope"><span class="nc" aria-hidden="true">2</span><h3>Una frontera mostrada, no postulada</h3></div><p class="menor">Entre lo que puede delegarse en la máquina y lo que exige a alguien que responda, como gradiente de estabilidad sobre un caso.</p></li>
-<li class="tarjeta"><div class="tope"><span class="nc" aria-hidden="true">3</span><h3>El concepto de prótesis hermenéutica</h3></div><p class="menor">Con sus dos diagnósticos, el infortunio de autoridad y el de prefiguración, dice cómo trabajan juntos el modelo y el investigador.</p></li>
+<div class="tabla">
+<div class="plano" data-paso="2">
+<h2 class="frase g ancha" data-paso="2">¿Cuándo vale como conocimiento lo que producimos con un modelo de lenguaje, y <em>quién responde</em> por ello?</h2>
+<ol class="linea motivo sep2" style="--n:3" data-paso="3" data-espera="4200">
+<li data-paso="3" style="--i:1"><b>Configurar</b></li>
+<li data-paso="3" style="--i:3"><b>Validar</b></li>
+<li data-paso="3" style="--i:5"><b>Responder</b></li>
 </ol>
-<div class="flechas tres"><svg class="fb" viewBox="0 0 16 18" aria-hidden="true"><path d="M8 1v13M3 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="fb" viewBox="0 0 16 18" aria-hidden="true"><path d="M8 1v13M3 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="fb" viewBox="0 0 16 18" aria-hidden="true"><path d="M8 1v13M3 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<p class="punteado"><strong>Límite y apertura crítica.</strong> La hipótesis se revisa si, en una serie de casos y ante evaluadores independientes, el modelo satisface los criterios más dependientes del contexto con tanta estabilidad como los de registro. Su alcance es acotado: vale para tareas de interpretación, el caso no generaliza, y la tesis sobre la imputación es condicional, no una afirmación sobre lo que ninguna máquina podrá hacer.</p>
-<div class="flechas"><svg class="fb" viewBox="0 0 16 18" aria-hidden="true"><path d="M8 1v13M3 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<p class="resp"><strong>Horizonte final.</strong> Decir en qué condiciones el conocimiento producido con estos sistemas puede ser certificado por una institución, y quién responde por él. La originalidad no está en afirmar que existe una brecha, sino en construir la teoría del criterio que permite gobernarla.</p>
 </div>
 </div>
-<div class="pie">
+</section>
 
-<p class="firma">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</p>
-<p class="num"><span class="vh">Sección </span>12 / 12</p>
+<!-- 2 -->
+<section class="escena clara" id="problema" aria-labelledby="q-problema">
+<div class="cabeza"><p class="num" aria-hidden="true">02</p><h2 class="pregunta" id="q-problema">¿Cuál es el problema?</h2></div>
+<div class="tabla">
+<div class="plano duo" data-paso="1" data-hasta="2">
+<div class="pila">
+<p class="frase" data-paso="1" data-hasta="1">En 2026 se anunció una prueba del problema de Navier-Stokes en dos versiones: una <b>escrita</b> y otra en <b>Lean</b>.</p>
+<div data-paso="2" data-hasta="2">
+<p class="frase">Lean certificó <em>una</em> prueba. No dice si es la del teorema anunciado.</p>
+<p class="nota" data-paso="2" style="--i:4">Matemáticos de King's College y Cambridge mostraron que no coinciden del todo.</p>
+</div>
+</div>
+<svg class="fig hojas" viewBox="0 0 600 390" role="img" aria-label="Dos hojas, la prueba escrita y la prueba en Lean, que no coinciden">
+<path class="hoja" data-paso="1" d="M60 30 H200 L240 70 V310 H60 Z"/>
+<path class="hoja" data-paso="1" style="--i:2" d="M360 30 H500 L540 70 V310 H360 Z"/>
+<path class="ln traza" pathLength="1" data-paso="1" d="M60 30 H200 L240 70 V310 H60 Z"/>
+<path class="ln fina traza" pathLength="1" data-paso="1" style="--i:1" d="M200 30 V70 H240"/>
+<path class="ln fina traza" pathLength="1" data-paso="1" style="--i:2" d="M85 110 H215"/>
+<path class="ln fina traza" pathLength="1" data-paso="1" style="--i:2.4" d="M85 142 H205"/>
+<path class="ln fina traza" pathLength="1" data-paso="1" style="--i:2.8" d="M85 174 H215"/>
+<path class="ln fina traza" pathLength="1" data-paso="1" style="--i:3.2" d="M85 206 H190"/>
+<path class="ln fina traza" pathLength="1" data-paso="1" style="--i:3.6" d="M85 238 H215"/>
+<path class="ln fina traza" pathLength="1" data-paso="1" style="--i:4" d="M85 270 H160"/>
+<path class="ln traza" pathLength="1" data-paso="1" style="--i:2" d="M360 30 H500 L540 70 V310 H360 Z"/>
+<path class="ln fina traza" pathLength="1" data-paso="1" style="--i:3" d="M500 30 V70 H540"/>
+<path class="ln fina traza" pathLength="1" data-paso="1" style="--i:4" d="M385 110 H455"/>
+<path class="ln fina traza" pathLength="1" data-paso="1" style="--i:4.4" d="M405 142 H515"/>
+<path class="ln fina traza" pathLength="1" data-paso="1" style="--i:4.8" d="M405 174 H490"/>
+<path class="ln fina traza" pathLength="1" data-paso="1" style="--i:5.2" d="M425 206 H515"/>
+<path class="ln fina traza" pathLength="1" data-paso="1" style="--i:5.6" d="M405 238 H470"/>
+<path class="ln fina traza" pathLength="1" data-paso="1" style="--i:6" d="M385 270 H430"/>
+<text x="150" y="358" text-anchor="middle" class="rot" data-paso="1" style="--i:1">Prueba escrita</text>
+<text x="450" y="358" text-anchor="middle" class="rot" data-paso="1" style="--i:3">Prueba en Lean</text>
+<path class="ln oro gruesa traza" pathLength="1" data-paso="2" d="M472 284 l13 13 l26 -32"/>
+<path class="ln oro gruesa traza" pathLength="1" data-paso="2" style="--i:3" d="M272 152 H328"/>
+<path class="ln oro gruesa traza" pathLength="1" data-paso="2" style="--i:3.6" d="M272 184 H328"/>
+<path class="ln oro gruesa traza" pathLength="1" data-paso="2" style="--i:4.4" d="M284 206 L316 130"/>
+</svg>
+</div>
+
+<div class="plano" data-paso="3" data-hasta="4">
+<div class="dos">
+<div class="lado a t" data-paso="3"><p class="frase"><b>Validez lógica</b></p><p class="frase m">la comprueba una máquina</p></div>
+<div class="lado b t" data-paso="3"><p class="frase"><b>Validez epistémica</b></p><p class="frase m">cuándo una afirmación cuenta como conocimiento ante una comunidad</p></div>
+</div>
+<p class="frase g sep2 conclusion" data-paso="4">En la interpretación <em>no hay verificador</em>.</p>
+</div>
+
+<div class="plano" data-paso="5" data-hasta="5">
+<p class="rotulo" data-paso="5">La pregunta</p>
+<p class="frase g ancha" data-paso="5">¿Qué criterios permiten validar lo que se produce con un modelo de lenguaje?</p>
+<p class="frase g ancha sep" data-paso="5" style="--i:5"><em>¿Cuáles cumple el sistema y cuáles exigen a alguien que responda?</em></p>
+</div>
+
+<div class="plano" data-paso="6">
+<p class="frase g" data-paso="6">Tres etapas</p>
+<ol class="linea cajas sep2" style="--n:3" data-paso="6">
+<li data-paso="6" style="--i:1"><div class="caja"><span class="n">1</span><b>Reconstruir</b></div></li>
+<li data-paso="6" style="--i:3"><div class="caja"><span class="n">2</span><b>Construir y contrastar el criterio</b></div></li>
+<li data-paso="6" style="--i:5"><div class="caja"><span class="n">3</span><b>Formular la prótesis</b></div></li>
+</ol>
+</div>
+</div>
+</section>
+
+<!-- 3 -->
+<section class="escena oscura dos-tonos" id="tres-condiciones" aria-labelledby="q-tres">
+<div class="cabeza"><p class="num" aria-hidden="true">03</p><h2 class="pregunta" id="q-tres">¿Qué significa validar?</h2></div>
+<div class="tabla">
+<div class="plano duo" data-paso="1">
+<ol class="torre" aria-label="Tres condiciones, de arriba hacia la base">
+<li class="pieza p1" data-paso="1">Comprobar el resultado</li>
+<li class="pieza p2" data-paso="2">Establecer el proceso</li>
+<li class="pieza p3" data-paso="3">Responder</li>
+</ol>
+<div class="pila">
+<div data-paso="1" data-hasta="1"><p class="rotulo">Comprobar</p><p class="frase">Comparar con una respuesta conocida.</p></div>
+<div data-paso="2" data-hasta="2"><p class="rotulo">Establecer</p><p class="frase">Juzgar si cada paso se justifica en lo escrito.</p></div>
+<div data-paso="3" data-hasta="3"><p class="rotulo">Responder</p><p class="frase">Sostenerlo ante quien pide razones.</p></div>
+<div class="rag" data-paso="4" data-hasta="4">
+<p class="nota-rag"><b>Un ejemplo de ingeniería:</b> un sistema RAG, que responde a partir de documentos que él mismo recupera.</p>
+<ol class="linea cajas flujo mini" style="--n:4" data-paso="4">
+<li class="frio" data-paso="4" style="--i:1"><div class="caja"><b>Pregunta</b></div></li>
+<li class="frio" data-paso="4" style="--i:2.5"><div class="caja"><b>Recuperar pasajes</b></div></li>
+<li class="frio" data-paso="4" style="--i:4"><div class="caja"><b>Redactar respuesta</b></div></li>
+<li class="frio" data-paso="4" style="--i:5.5"><div class="caja"><b>Respuesta</b></div></li>
+</ol>
+<ul class="medidores">
+<li class="m1" data-paso="4" style="--i:8"><span class="liga">Comprobar</span><p><b>Exactitud:</b> compara la respuesta con una respuesta de referencia.</p><i class="aguja"></i></li>
+<li class="m2" data-paso="4" style="--i:12"><span class="liga">Establecer el proceso</span><p><b>Fidelidad:</b> revisa si cada afirmación está respaldada por los pasajes recuperados.</p><i class="aguja"></i></li>
+<li class="m3" data-paso="4" style="--i:16" data-espera="11000"><span class="liga">Responder</span><p><b>¿Quién responde si el pasaje no aplicaba al caso?</b> <em>Lo asume quien firma lo que el sistema entregó.</em></p><i class="aguja vacia"></i></li>
+</ul>
+</div>
+<p class="frase" data-paso="5" data-hasta="5">Las dos primeras <em>no se sostienen</em> sin la tercera.</p>
+<div class="conclusion" data-paso="6"><p class="frase">Un modelo solo no valida.</p><p class="frase sep" data-paso="6" style="--i:4">La unidad es <em>el modelo con el investigador</em>.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 4 -->
+<section class="escena clara" id="hipotesis" aria-labelledby="q-hipotesis">
+<div class="cabeza"><p class="num" aria-hidden="true">04</p><h2 class="pregunta" id="q-hipotesis">¿Qué esperamos encontrar?</h2></div>
+<div class="tabla">
+<div class="plano" data-paso="1" data-hasta="3">
+<p class="frase t" data-paso="1">Los criterios salen de la <b>tradición cualitativa</b>.</p>
+<div class="banda sep" data-paso="2" data-espera="4200">
+<p class="extremos"><span>se juzga desde el registro</span><span>pide juicio situado</span></p>
+<div class="franja"></div>
+<ol class="marcas"><li>Registro</li><li>Relación</li><li>Posición</li></ol>
+</div>
+<div class="pila sep">
+<p class="frase m" data-paso="2" data-hasta="2" style="--i:5"><b>Más estable</b> a la izquierda. <b>Menos estable</b> a la derecha.</p>
+<div data-paso="3">
+<p class="frase m"><b>La prueba del auditor:</b> ¿basta el registro para juzgar el paso?</p>
+<p class="nota" data-paso="3" style="--i:4">La responden terceros, antes de mirar los resultados.</p>
+</div>
+</div>
+</div>
+
+<div class="plano duo" data-paso="4" data-hasta="4">
+<svg class="fig ciclo" viewBox="0 0 760 540" role="img" aria-label="Ciclo del dato: dato, configuración, registro, auditoría, juicio situado, y vuelta al dato">
+<path id="ciclo-ruta" class="guia" d="M380 80 A195 195 0 1 1 379.9 80"/>
+<path class="ln traza" pathLength="1" data-paso="4" style="--i:1" d="M380 80 A195 195 0 0 1 565.5 214.7"/>
+<path class="ln traza" pathLength="1" data-paso="4" style="--i:3" d="M565.5 214.7 A195 195 0 0 1 494.6 432.8"/>
+<path class="ln traza" pathLength="1" data-paso="4" style="--i:5" d="M494.6 432.8 A195 195 0 0 1 265.4 432.8"/>
+<path class="ln traza" pathLength="1" data-paso="4" style="--i:7" d="M265.4 432.8 A195 195 0 0 1 194.5 214.7"/>
+<path class="ln oro gruesa traza" pathLength="1" data-paso="4" style="--i:10" d="M194.5 214.7 A195 195 0 0 1 380 80"/>
+<g data-paso="4" style="--i:0"><circle class="nodo" cx="380" cy="80" r="11"/><text x="380" y="50" text-anchor="middle" class="rot">Dato</text></g>
+<g data-paso="4" style="--i:2"><circle class="nodo" cx="565.5" cy="214.7" r="11"/><text x="588" y="223" class="rot">Configuración</text></g>
+<g data-paso="4" style="--i:4"><circle class="nodo" cx="494.6" cy="432.8" r="11"/><text x="514" y="468" class="rot">Registro</text></g>
+<g data-paso="4" style="--i:6"><circle class="nodo" cx="265.4" cy="432.8" r="11"/><text x="246" y="468" text-anchor="end" class="rot">Auditoría</text></g>
+<g data-paso="4" style="--i:8"><circle class="nodo oro" cx="194.5" cy="214.7" r="11"/><text x="172" y="223" text-anchor="end" class="rot">Juicio situado</text></g>
+<g data-paso="4" style="--i:9"><text x="380" y="266" text-anchor="middle" class="rot t-oro">Investigador</text><text x="380" y="298" text-anchor="middle" class="sub">acepta, corrige</text><text x="380" y="324" text-anchor="middle" class="sub">o rechaza</text></g>
+<g class="viajero" data-paso="4" style="--i:11"><circle r="10"><animateMotion dur="8s" repeatCount="indefinite"><mpath href="#ciclo-ruta"/></animateMotion></circle></g>
+</svg>
+<div>
+<p class="rotulo" data-paso="4">El ciclo del dato</p>
+<p class="frase" data-paso="4" style="--i:9" data-espera="7500">El investigador <em>acepta, corrige o rechaza</em>, y cierra el ciclo.</p>
+</div>
+</div>
+
+<div class="plano" data-paso="5">
+<p class="frase ancha t" data-paso="5">La hipótesis se debilita si evaluadores independientes hallan <b>igual estabilidad en los dos extremos</b>.</p>
+<div class="banda pareja sep t" data-paso="5" style="--i:2" data-espera="6000">
+<div class="franja"></div>
+<ol class="marcas"><li>Registro</li><li>Relación</li><li>Posición</li></ol>
+</div>
+<p class="frase g ancha sep2 conclusion" data-paso="6">Producir una interpretación y responder por ella son <em>capacidades distintas</em>.</p>
+</div>
+</div>
+</section>
+
+<!-- 5 -->
+<section class="escena oscura" id="campo" aria-labelledby="q-campo">
+<div class="cabeza"><p class="num" aria-hidden="true">05</p><h2 class="pregunta" id="q-campo">¿Qué dice el campo?</h2></div>
+<div class="tabla">
+<div class="plano cifras" data-paso="1" data-hasta="1">
+<p class="cifra mayor" data-paso="1" data-espera="5200"><b data-cuenta="105">105</b><span>trabajos en la matriz</span><i class="tira" style="--w:100%"></i></p>
+<p class="cifra" data-paso="1" style="--i:6"><b data-cuenta="94">94</b><span>con veredicto</span><i class="tira" style="--w:89.5%"></i></p>
+<p class="cifra" data-paso="1" style="--i:9"><b data-cuenta="62">62</b><span>citados</span><i class="tira" style="--w:59%"></i></p>
+</div>
+
+<div class="plano" data-paso="2" data-hasta="2">
+<div class="dos">
+<div class="lado a" data-paso="2"><p class="frase"><b>El modelo configura</b></p><p class="frase m">busca, verifica, ordena</p></div>
+<div class="lado b humano" data-paso="2"><p class="frase"><b><em>El autor responde</em></b></p><p class="frase m">fija las preguntas, decide qué citar</p></div>
+</div>
+<p class="frase m ancha sep2 conclusion" data-paso="2" style="--i:6" data-espera="5600"><b>La IA como prótesis.</b> Es el método de la tesis aplicado a su propia bibliografía.</p>
+</div>
+
+<div class="plano duo" data-paso="3">
+<svg class="fig anillos" viewBox="0 0 600 600" aria-hidden="true">
+<circle class="anillo a6" data-paso="3" style="--i:7.5" cx="300" cy="300" r="292"/>
+<circle class="anillo a5" data-paso="3" style="--i:6" cx="300" cy="300" r="246"/>
+<circle class="anillo a4" data-paso="3" style="--i:4.5" cx="300" cy="300" r="198"/>
+<circle class="anillo a3" data-paso="3" style="--i:3" cx="300" cy="300" r="150"/>
+<circle class="anillo a2" data-paso="3" style="--i:1.5" cx="300" cy="300" r="102"/>
+<circle class="anillo a1" data-paso="3" style="--i:0" cx="300" cy="300" r="54"/>
+<text x="300" y="308" text-anchor="middle" class="centro-anillo" data-paso="3">Ricœur</text>
+</svg>
+<div>
+<ol class="niveles">
+<li class="n1" data-paso="3" style="--i:0">Ricœur</li>
+<li class="n2" data-paso="3" style="--i:1.5">Austin, Habermas y Floridi</li>
+<li class="n3" data-paso="3" style="--i:3">Ihde y Fricker</li>
+<li class="n4" data-paso="3" style="--i:4.5">Fuentes del criterio</li>
+<li class="n5" data-paso="3" style="--i:6">Campo en discusión (50 trabajos)</li>
+<li class="n6" data-paso="3" style="--i:7.5">Trasfondo</li>
+</ol>
+<div class="pila sep">
+<p class="frase m conclusion" data-paso="3" data-hasta="3" style="--i:9" data-espera="6000">El nivel dice <em>cuánto se lee</em> a cada uno.</p>
+<div data-paso="4">
+<p class="frase m">De <b>Austin</b>, el infortunio.</p>
+<p class="frase m" data-paso="4" style="--i:3">De <b>Habermas</b>, dar razones ante otros.</p>
+<p class="frase m" data-paso="4" style="--i:6" data-espera="5600">De <b>Floridi</b>, un agente sin estados mentales.</p>
+</div>
+</div>
+<p class="enlace sep" data-paso="5"><a href="mapa.html">Explorar el mapa del campo <span aria-hidden="true">→</span></a></p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 6 -->
+<section class="escena clara" id="categorias" aria-labelledby="q-categorias">
+<div class="cabeza"><p class="num" aria-hidden="true">06</p><h2 class="pregunta" id="q-categorias">¿Con qué categorías?</h2></div>
+<div class="tabla">
+<div class="plano" data-paso="1">
+<ol class="linea cajas tiempos" style="--n:3">
+<li data-paso="1"><div class="caja"><b>Qué falta</b><span class="termino" style="--i:2">validación epistémica</span><span class="termino propia" style="--i:4">agencia sin imputación</span></div></li>
+<li data-paso="2"><div class="caja"><b>Qué acto resulta</b><span class="termino propia" style="--i:2">infortunio de autoridad</span><span class="termino propia" style="--i:4">infortunio de prefiguración</span></div></li>
+<li data-paso="3"><div class="caja"><b>Cómo se gobierna</b><span class="termino" style="--i:2">criterio de validación</span><span class="termino propia" style="--i:4">prótesis hermenéutica</span></div></li>
+</ol>
+<p class="frase g sep2 conclusion" data-paso="4"><em>Cuatro</em> son propias.</p>
+</div>
+</div>
+</section>
+
+<!-- 7 -->
+<section class="escena oscura" id="agencia" aria-labelledby="q-agencia">
+<div class="cabeza"><p class="num" aria-hidden="true">07</p><h2 class="pregunta" id="q-agencia">¿Qué le falta al modelo?</h2></div>
+<div class="tabla">
+<div class="plano" data-paso="1" data-hasta="3">
+<svg class="fig arco" viewBox="0 0 1000 350" role="img" aria-label="Arco de la triple mímesis, de la prefiguración a la refiguración, con un retorno que solo se cierra en el investigador">
+<defs><linearGradient id="g-vuelve" gradientUnits="userSpaceOnUse" x1="880" y1="280" x2="560" y2="110"><stop offset="0" stop-color="#CFBA97"/><stop offset=".55" stop-color="#CFBA97" stop-opacity=".45"/><stop offset="1" stop-color="#CFBA97" stop-opacity="0"/></linearGradient></defs>
+<path id="arco-ruta" class="ln gruesa traza lenta" pathLength="1" data-paso="1" style="--i:1" d="M120 280 Q500 -140 880 280"/>
+<g data-paso="1" style="--i:0"><circle class="nodo" cx="120" cy="280" r="12"/><text x="120" y="332" text-anchor="middle" class="romano">I</text></g>
+<g data-paso="1" style="--i:3"><circle class="nodo oro" cx="500" cy="70" r="12"/><text x="500" y="42" text-anchor="middle" class="romano">II</text></g>
+<g data-paso="1" style="--i:6"><circle class="nodo" cx="880" cy="280" r="12"/><text x="880" y="332" text-anchor="middle" class="romano">III</text></g>
+<g class="viajero" data-paso="1" data-hasta="1" style="--i:7"><circle r="9"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#arco-ruta"/></animateMotion></circle></g>
+<path class="vuelve traza lenta" pathLength="1" data-paso="2" data-hasta="2" d="M880 280 Q700 270 548 105"/>
+<g class="viajero" data-paso="2" data-hasta="2"><circle r="9"><animateMotion dur="2.8s" repeatCount="indefinite" path="M880 280 Q700 270 548 105"/><animate attributeName="opacity" values="1;.7;0" dur="2.8s" repeatCount="indefinite"/></circle></g>
+<path class="ln oro gruesa traza lenta" pathLength="1" data-paso="3" d="M880 280 H526"/>
+<path class="ln oro traza" pathLength="1" data-paso="3" style="--i:5" d="M526 280 A26 26 0 1 0 474 280 A26 26 0 1 0 526 280"/>
+<g data-paso="3" style="--i:4"><circle class="nodo oro" cx="500" cy="280" r="12"/><text x="500" y="340" text-anchor="middle" class="rot t-oro">Investigador</text></g>
+<g class="viajero" data-paso="3" style="--i:5"><circle r="9"><animateMotion dur="3s" repeatCount="indefinite" path="M880 280 H500"/></circle></g>
+</svg>
+<ol class="mimesis">
+<li data-paso="1" style="--i:0"><b>Mímesis I</b> prefiguración<i>le es ajena, su corpus es de otros</i></li>
+<li data-paso="1" style="--i:3"><b>Mímesis II</b> configuración<i>la habita</i></li>
+<li data-paso="1" style="--i:6" data-espera="6200"><b>Mímesis III</b> refiguración<i>es del lector, el investigador</i></li>
+</ol>
+<div class="pila sep">
+<p class="frase m ancha" data-paso="2" data-hasta="2" style="--i:2">Lo leído vuelve a quien configuró. <em>Al modelo no le vuelve nada.</em></p>
+<p class="frase m ancha" data-paso="3" style="--i:3"><em>Imputable</em> es quien lo recibe y se reconoce en ello.</p>
+</div>
+</div>
+
+<div class="plano" data-paso="4" data-hasta="4">
+<ol class="trio">
+<li data-paso="4" style="--i:0"><b>Permanecer.</b></li>
+<li data-paso="4" style="--i:3"><b>Tener algo que perder.</b></li>
+<li data-paso="4" style="--i:6"><b>Ser reconocido.</b></li>
+</ol>
+<p class="frase sep2 conclusion" data-paso="4" style="--i:10" data-espera="6200">Nada de eso se consigue <em>añadiendo capacidad</em>.</p>
+</div>
+
+<div class="plano duo" data-paso="5">
+<div class="conclusion">
+<p class="frase g" data-paso="5">La imputación no desaparece.</p>
+<p class="frase g" data-paso="5" style="--i:3"><em>Se desplaza.</em></p>
+</div>
+<svg class="fig abanico" viewBox="0 0 640 300" role="img" aria-label="La imputación se desplaza hacia la empresa, la institución y el investigador">
+<g data-paso="5" style="--i:3"><circle class="hueco" cx="40" cy="150" r="13"/><text x="40" y="196" text-anchor="middle" class="sub">modelo</text></g>
+<path id="ab-1" class="ln traza" pathLength="1" data-paso="5" style="--i:5" d="M54 150 C210 150 230 50 380 50"/>
+<path id="ab-2" class="ln traza" pathLength="1" data-paso="5" style="--i:6" d="M54 150 H380"/>
+<path id="ab-3" class="ln traza" pathLength="1" data-paso="5" style="--i:7" d="M54 150 C210 150 230 250 380 250"/>
+<g data-paso="5" style="--i:7"><circle class="nodo oro" cx="380" cy="50" r="10"/><text x="404" y="61" class="destino">empresa</text></g>
+<g data-paso="5" style="--i:8"><circle class="nodo oro" cx="380" cy="150" r="10"/><text x="404" y="161" class="destino">institución</text></g>
+<g data-paso="5" style="--i:9"><circle class="nodo oro" cx="380" cy="250" r="10"/><text x="404" y="261" class="destino">investigador</text></g>
+<g class="viajero" data-paso="5" style="--i:9"><circle r="8"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#ab-1"/></animateMotion></circle><circle r="8"><animateMotion dur="2.4s" begin=".8s" repeatCount="indefinite"><mpath href="#ab-2"/></animateMotion></circle><circle r="8"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite"><mpath href="#ab-3"/></animateMotion></circle></g>
+</svg>
+</div>
+</div>
+</section>
+
+<!-- 8 -->
+<section class="escena clara" id="infortunios" aria-labelledby="q-infortunios">
+<div class="cabeza"><p class="num" aria-hidden="true">08</p><h2 class="pregunta" id="q-infortunios">¿Qué acto resulta?</h2></div>
+<div class="tabla">
+<div class="plano duo" data-paso="1" data-hasta="4">
+<svg class="fig ejes" viewBox="0 0 640 590" role="img" aria-label="Plano de dos ejes: el contenido, verdadero o falso, y el acto, afortunado o infortunado">
+<rect class="cuad" x="64" y="72" width="272" height="232" rx="8" data-paso="2" style="--i:0"/>
+<rect class="cuad" x="352" y="72" width="272" height="232" rx="8" data-paso="2" style="--i:2"/>
+<rect class="cuad bajo" x="64" y="320" width="272" height="232" rx="8" data-paso="2" style="--i:4"/>
+<rect class="cuad bajo" x="352" y="320" width="272" height="232" rx="8" data-paso="2" style="--i:6"/>
+<rect class="resalte" x="352" y="320" width="272" height="232" rx="8" data-paso="4"/>
+<path class="ln traza lenta" pathLength="1" data-paso="1" d="M56 312 H632"/>
+<path class="ln traza lenta" pathLength="1" data-paso="1" style="--i:3" d="M344 64 V560"/>
+<g data-paso="1" style="--i:2"><text x="200" y="44" text-anchor="middle" class="eje"><tspan class="sub">contenido</tspan> verdadero</text><text x="488" y="44" text-anchor="middle" class="eje"><tspan class="sub">contenido</tspan> falso</text></g>
+<g data-paso="1" style="--i:5"><text transform="rotate(-90 22 188)" x="22" y="188" text-anchor="middle" class="eje"><tspan class="sub">acto</tspan> afortunado</text><text transform="rotate(-90 46 188)" x="46" y="188" text-anchor="middle" class="sub">alguien lo sostiene</text></g>
+<g data-paso="1" style="--i:6"><text transform="rotate(-90 22 436)" x="22" y="436" text-anchor="middle" class="eje"><tspan class="sub">acto</tspan> infortunado</text><text transform="rotate(-90 46 436)" x="46" y="436" text-anchor="middle" class="sub">nadie lo sostiene</text></g>
+<text x="200" y="196" text-anchor="middle" class="rot" data-paso="2" style="--i:0">aserción lograda</text>
+<text text-anchor="middle" class="rot" data-paso="2" style="--i:2"><tspan x="488" y="182">error de</tspan><tspan x="488" y="212">quien responde</tspan></text>
+<text x="200" y="444" text-anchor="middle" class="rot" data-paso="2" style="--i:4">acierto del modelo</text>
+<text text-anchor="middle" class="rot" data-paso="2" style="--i:6"><tspan x="488" y="430">lo que se llama</tspan><tspan x="488" y="460">alucinación</tspan></text>
+<circle class="cae" data-paso="3" style="--i:0" cx="92" cy="362" r="7"/>
+<circle class="cae" data-paso="3" style="--i:1.2" cx="150" cy="512" r="7"/>
+<circle class="cae" data-paso="3" style="--i:.5" cx="232" cy="372" r="7"/>
+<circle class="cae" data-paso="3" style="--i:2.1" cx="296" cy="498" r="7"/>
+<circle class="cae" data-paso="3" style="--i:1.6" cx="104" cy="530" r="7"/>
+<circle class="cae" data-paso="3" style="--i:2.8" cx="262" cy="528" r="7"/>
+<circle class="cae" data-paso="3" style="--i:.9" cx="312" cy="356" r="7"/>
+<circle class="cae" data-paso="3" style="--i:3.3" cx="200" cy="492" r="7"/>
+<circle class="cae" data-paso="3" style="--i:.3" cx="386" cy="366" r="7"/>
+<circle class="cae" data-paso="3" style="--i:1.9" cx="440" cy="514" r="7"/>
+<circle class="cae" data-paso="3" style="--i:1.1" cx="520" cy="360" r="7"/>
+<circle class="cae" data-paso="3" style="--i:2.5" cx="588" cy="500" r="7"/>
+<circle class="cae" data-paso="3" style="--i:3" cx="600" cy="372" r="7"/>
+<circle class="cae" data-paso="3" style="--i:3.6" cx="520" cy="530" r="7"/>
+<path class="ln oro gruesa traza lenta" pathLength="1" data-paso="4" style="--i:3" d="M60 566 V578 H628 V566"/>
+</svg>
+<div class="pila">
+<p class="frase" data-paso="1" data-hasta="2" style="--i:3" data-espera="4800">Dos ejes: el <b>contenido</b> y el <b>acto</b>.</p>
+<p class="frase" data-paso="3" data-hasta="3" style="--i:5" data-espera="5400">Toda salida del modelo está <em>aquí</em>.</p>
+<div class="conclusion" data-paso="4"><p class="frase">Alucinación nombra un cuadrante.</p><p class="frase sep" data-paso="4" style="--i:4" data-espera="6000"><em>Infortunio nombra la fila.</em></p></div>
+</div>
+</div>
+
+<div class="plano duo" data-paso="5">
+<svg class="fig lecturas" viewBox="0 0 640 480" role="img" aria-label="Dos círculos que se superponen solo en parte: la lectura del modelo y la lectura de quienes conocen el contexto">
+<circle class="disco sep-a" cx="225" cy="220" r="150" data-paso="5"/>
+<circle class="disco oro sep-b" cx="415" cy="220" r="150" data-paso="5"/>
+<text x="150" y="420" text-anchor="middle" class="rot" data-paso="5" style="--i:7">lectura del modelo</text>
+<text text-anchor="middle" class="rot" data-paso="5" style="--i:7"><tspan x="480" y="420">lectura de quienes</tspan><tspan x="480" y="450">conocen el contexto</tspan></text>
+<path class="ln oro gruesa traza" pathLength="1" data-paso="5" style="--i:9" d="M225 220 H415"/>
+<g data-paso="5" style="--i:9"><circle class="nodo oro" cx="225" cy="220" r="8"/><circle class="nodo oro" cx="415" cy="220" r="8"/><text x="320" y="202" text-anchor="middle" class="rot">distancia</text></g>
+</svg>
+<div>
+<p class="rotulo" data-paso="5">Segundo infortunio</p>
+<p class="frase" data-paso="5" style="--i:2">Interpretar desde un <em>fondo ajeno</em>.</p>
+<p class="frase m sep" data-paso="5" style="--i:9">La agraviada es esa comunidad.</p>
+<p class="frase m sep conclusion" data-paso="5" style="--i:12" data-espera="7000"><b>No es un sesgo.</b></p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 9 -->
+<section class="escena oscura" id="protesis" aria-labelledby="q-protesis">
+<div class="cabeza"><p class="num" aria-hidden="true">09</p><h2 class="pregunta" id="q-protesis">¿Cómo se gobierna?</h2></div>
+<div class="tabla">
+<div class="plano" data-paso="1">
+<ol class="linea cajas flujo" style="--n:4" data-paso="1">
+<li class="humano" data-paso="1" style="--i:0"><div class="caja"><b>Investigador</b><small>encuadra</small></div></li>
+<li class="frio" data-paso="1" style="--i:2"><div class="caja"><b>Modelo</b><small>configura</small></div></li>
+<li class="frio" data-paso="1" style="--i:4"><div class="caja"><b>Registro</b><small>lo que queda escrito</small></div></li>
+<li class="humano" data-paso="1" style="--i:6"><div class="caja"><b>Investigador</b><small>responde</small></div></li>
+</ol>
+<div class="pila sep2">
+<p class="frase ancha" data-paso="1" data-hasta="1" style="--i:8" data-espera="6500">El modelo con su arnés es prótesis del investigador. <em>No al revés.</em></p>
+<p class="frase g" data-paso="2" data-hasta="2"><em>Leer</em> en vez de creer.</p>
+<p class="frase ancha" data-paso="3" data-hasta="3">Más que supervisión: el investigador está <em>al comienzo y al final</em>.</p>
+<div data-paso="4" data-hasta="4">
+<p class="frase">Delegar el juicio <em>lo atrofia</em>.</p>
+<ul class="resguardos">
+<li data-paso="4" style="--i:4">Codificar a ciegas antes de ver</li>
+<li data-paso="4" style="--i:7">Justificar cada aceptación y cada rechazo</li>
+<li data-paso="4" style="--i:10" data-espera="6800">Buscar el caso negativo</li>
+</ul>
+</div>
+<p class="frase ancha conclusion" data-paso="5">Si sus lecturas se van pareciendo a las del modelo, hay atrofia. <em>Se puede medir.</em></p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 10 -->
+<section class="escena clara" id="metodo" aria-labelledby="q-metodo">
+<div class="cabeza"><p class="num" aria-hidden="true">10</p><h2 class="pregunta" id="q-metodo">¿Cómo se pone a prueba?</h2></div>
+<div class="tabla">
+<div class="plano" data-paso="1" data-hasta="1">
+<p class="frase g" data-paso="1"><em>Explicar y comprender</em></p>
+<ol class="linea cajas sep2" style="--n:4" data-paso="1">
+<li data-paso="1" style="--i:2"><div class="caja"><span class="n">1</span><b>Reconstrucción</b><small>entrega las categorías</small></div></li>
+<li data-paso="1" style="--i:4"><div class="caja"><span class="n">2</span><b>Tipología</b><small>entrega los criterios ordenados</small></div></li>
+<li data-paso="1" style="--i:6"><div class="caja"><span class="n">3</span><b>Caso</b><small>entrega la frontera observada</small></div></li>
+<li data-paso="1" style="--i:8" data-espera="6000"><div class="caja"><span class="n">4</span><b>Diseño conceptual</b><small>la prótesis</small></div></li>
+</ol>
+</div>
+
+<div class="plano cifras" data-paso="2" data-hasta="2">
+<p class="rotulo" data-paso="2">El caso</p>
+<p class="cifra enorme" data-paso="2" data-espera="5000"><b data-cuenta="1830">1.830</b><span>imágenes de la cultura visual del narcotráfico colombiano</span></p>
+</div>
+
+<div class="plano" data-paso="3">
+<p class="frase g" data-paso="3">Tres contrastes</p>
+<ol class="trio contrastes sep2">
+<li data-paso="3" style="--i:2"><b>modelo</b><i>frente a</i><b>lectores locales</b></li>
+<li data-paso="3" style="--i:5"><b>con teoría</b><i>y</i><b>sin teoría</b></li>
+<li data-paso="3" style="--i:8" data-espera="6000"><b>español</b><i>e</i><b>inglés</b><small>exploratorio</small></li>
+</ol>
+</div>
+</div>
+</section>
+
+<!-- 11 -->
+<section class="escena oscura dos-tonos" id="arquitectura" aria-labelledby="q-arq">
+<div class="cabeza"><p class="num" aria-hidden="true">11</p><h2 class="pregunta" id="q-arq">¿Con qué instrumento?</h2></div>
+<div class="tabla">
+<div class="plano" data-paso="1">
+<p class="rotulo arq-titulo" data-paso="1">La arquitectura del prototipo <span class="leyenda" data-paso="2" style="--i:9">línea punteada: previsto en la tesis</span></p>
+<ol class="arq">
+<li class="capa humano" data-paso="1" style="--i:1">
+<p class="quien"><b>Entradas</b><small>las fija el investigador</small></p>
+<div class="comps">
+<div class="caja"><b>Corpus y catálogo</b><small>1.830 imágenes con procedencia, derechos y sensibilidad</small></div>
+<div class="caja"><b>Teoría inyectada</b><small>Teoría Fundamentada y capas de análisis visual</small></div>
+</div>
+<p class="aqui" data-paso="5" style="--i:1"><b>Responder</b><small>fija las entradas y la teoría</small></p>
+</li>
+<li class="capa" data-paso="2">
+<p class="quien"><b>Arnés</b><small>orquesta el análisis paso a paso</small></p>
+<div class="comps motor">
+<div class="caja arnes">
+<ol class="seis">
+<li data-paso="2" style="--i:1"><span>1</span>Microanálisis</li>
+<li data-paso="2" style="--i:2"><span>2</span>Abierta</li>
+<li data-paso="2" style="--i:3"><span>3</span>Axial</li>
+<li data-paso="2" style="--i:4"><span>4</span>Procesual</li>
+<li data-paso="2" style="--i:5"><span>5</span>Selectiva</li>
+<li data-paso="2" style="--i:6"><span>6</span>Integración</li>
+</ol>
+<p class="pie-arnes" data-paso="2" style="--i:8">Seis pasos de codificación, del microanálisis a la integración teórica. Cada uno es una instrucción con su esquema de respuesta. <span class="plan">Criterios por paso</span></p>
+</div>
+<p class="ida-vuelta" data-paso="2" style="--i:7"><span class="va">imagen e instrucción</span><span class="viene">respuesta estructurada</span></p>
+<div class="caja" data-paso="2" style="--i:7"><b>Modelo multimodal</b><small>servicio externo por API, visión y texto</small></div>
+</div>
+<p class="aqui nadie" data-paso="5" style="--i:3"><b>Comprobar</b><small>no vive en ningún componente</small></p>
+</li>
+<li class="capa n-registro" data-paso="3">
+<p class="quien"><b>Registro</b><small>lo que queda escrito</small></p>
+<div class="comps">
+<div class="caja"><b>Traza de cada paso</b><small>descripción, códigos, memo e imagen de origen</small></div>
+<div class="caja" data-paso="3" style="--i:2"><b>Historial y libro de códigos</b><small>iteraciones, saturación, árbol y matriz comparativa</small></div>
+</div>
+<p class="aqui frio" data-paso="5" style="--i:5"><b>Establecer</b><small>lo juzga el auditor con el registro</small></p>
+</li>
+<li class="capa humano" data-paso="4">
+<p class="quien"><b>Lectura</b><small>quién juzga y quién responde</small></p>
+<div class="comps">
+<div class="caja plan"><b>Auditor</b><small>juzga cada paso solo con el registro</small></div>
+<div class="caja n-inv" data-paso="4" style="--i:2" data-espera="6000"><b>Investigador</b><small>lee, acepta o rechaza, y responde</small></div>
+</div>
+<p class="aqui" data-paso="5" style="--i:7" data-espera="6500"><b>Responder</b><small>asume el resultado</small></p>
+</li>
+</ol>
+<p class="nota arq-nota" data-paso="5" style="--i:9">No se asume que el modelo razone: se llama razonamiento a la traza de pasos.</p>
+</div>
+</div>
+</section>
+
+<!-- 12 -->
+<section class="escena clara hielo" id="cierre-de-ruta" aria-labelledby="q-ruta">
+<div class="cabeza"><p class="num" aria-hidden="true">12</p><h2 class="pregunta" id="q-ruta">¿Cómo se escribe y en cuánto tiempo?</h2></div>
+<div class="tabla">
+<div class="plano" data-paso="1" data-hasta="1">
+<div class="meses" data-paso="1" data-espera="6500">
+<p class="cifra enorme"><b data-cuenta="18" data-dur="3600">18</b><span>meses, tres hitos</span></p>
+<div class="riel"><i class="lleno"></i>
+<ol class="hitos">
+<li style="--x:38.889%;--t:1.4s"><b>mes 7</b></li>
+<li style="--x:72.222%;--t:2.6s"><b>mes 13</b></li>
+<li style="--x:100%;--t:3.6s"><b>mes 18</b></li>
+</ol>
+</div>
+</div>
+</div>
+
+<div class="plano" data-paso="2">
+<ol class="linea cajas cadena" style="--n:6" data-paso="2">
+<li data-paso="2" style="--i:0"><div class="caja"><span class="n">1</span><b>Del bloqueo ontológico a la validación</b></div></li>
+<li data-paso="2" style="--i:2"><div class="caja"><span class="n">2</span><b>Configurar sin refigurar</b></div></li>
+<li data-paso="2" style="--i:4"><div class="caja"><span class="n">3</span><b>Infortunios de autoridad epistémica</b></div></li>
+<li data-paso="2" style="--i:6"><div class="caja"><span class="n">4</span><b>Criterios sin sujeto</b></div></li>
+<li data-paso="2" style="--i:8"><div class="caja"><span class="n">5</span><b>El andamiaje a prueba</b></div></li>
+<li data-paso="2" style="--i:10" data-espera="6500"><div class="caja"><span class="n">6</span><b>La prótesis hermenéutica</b></div></li>
+</ol>
+<div class="pila sep2">
+<p class="frase ancha" data-paso="3" data-hasta="3">Cada capítulo resuelve una tensión que el siguiente <em>necesita resuelta</em>.</p>
+<p class="frase ancha conclusion" data-paso="4">No parte de cero: hay <em>un artículo escrito</em> y <em>un prototipo que funciona</em>.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 13 -->
+<section class="escena oscura final" id="cierre" aria-labelledby="q-cierre">
+<div class="cabeza"><p class="num" aria-hidden="true">13</p><h2 class="pregunta" id="q-cierre">¿Qué queda?</h2></div>
+<div class="tabla">
+<div class="plano" data-paso="1" data-hasta="2">
+<ol class="trio aportes">
+<li class="t" data-paso="1" style="--i:0"><span class="n">1</span><b>Una tipología de criterios</b></li>
+<li class="t" data-paso="1" style="--i:3"><span class="n">2</span><b>Una frontera que se contrasta</b></li>
+<li class="t" data-paso="1" style="--i:6" data-espera="5400"><span class="n">3</span><b>La prótesis hermenéutica</b></li>
+</ol>
+<p class="frase ancha sep2" data-paso="2"><em>Límite:</em> vale para tareas de interpretación. La predicción se revisa si el caso no la confirma.</p>
+</div>
+
+<div class="plano" data-paso="3" data-hasta="3">
+<p class="rotulo" data-paso="3">Horizonte</p>
+<p class="frase g ancha" data-paso="3" style="--i:1">¿En qué condiciones puede una institución certificar lo producido con estos sistemas, y <em>quién responde</em> por ello?</p>
+</div>
+
+<div class="plano" data-paso="4">
+<ol class="linea motivo" style="--n:3" data-paso="4" data-espera="4200">
+<li data-paso="4" style="--i:1"><b>Configurar</b></li>
+<li data-paso="4" style="--i:3"><b>Validar</b></li>
+<li data-paso="4" style="--i:5"><b>Responder</b></li>
+</ol>
+<p class="gracias" data-paso="4" style="--i:8">Gracias.</p>
 </div>
 </div>
 </section>
 
 </main>
-<script src="assets/presentacion.js"></script>
+<footer class="pie">Carlos Isaac Zainea Maya · X Coloquio de Posgrados · 5 de diciembre de 2026</footer>
 </body>
 </html>

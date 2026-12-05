@@ -240,6 +240,20 @@ def make_diagrams():
     d.edge(300,235,348,235);d.edge(650,235,698,235)
     d.note("Una cadena","Cada capítulo resuelve una tensión que es condición del siguiente. Los tres primeros parten de un artículo ya escrito.",322,82)
     ds["capitulos"]=d
+    d=Diagram("El ejemplo de un sistema RAG")
+    for i,(head,body,skin) in enumerate([
+        ("Pregunta","Alguien consulta al asistente.","ice"),
+        ("Recuperación","El sistema busca pasajes en sus documentos.","paper"),
+        ("Redacción","El modelo escribe apoyado en esos pasajes.","paper"),
+        ("Respuesta","Llega con citas y forma de autoridad.","ice")]):
+        d.box("",i*260,8,220,112,head,body,skin,19,15)
+        if i: d.edge(i*260-40,64,i*260-2,64)
+    d.box("",0,150,315,130,"Exactitud","Compara la respuesta con una respuesta de referencia. Es comprobar.","ice",19,15.5)
+    d.box("",342,150,315,130,"Fidelidad","Revisa si cada afirmación está respaldada por los pasajes. Es establecer el proceso.","ice",19,15.5)
+    d.box("",684,150,316,130,"¿Quién responde?","Ninguna medida lo dice, si el pasaje no aplicaba al caso.","planned",19,15.5)
+    d.edge(315,215,340,215);d.edge(657,215,682,215)
+    d.box("",0,305,1000,96,"La tercera condición no la cumple el sistema","La cumple quien firma lo que el asistente le entregó.","navy",20,17)
+    ds["ejemplo-rag"]=d
     return ds
 
 
@@ -397,7 +411,7 @@ def rewrite_pptx(source, target, ids):
     doc.save(str(target))
 
 
-SLIDE_IDS = ["portada","planteamiento","tres-condiciones","justificacion","pregunta","objetivos",
+SLIDE_IDS = ["portada","planteamiento","tres-condiciones","ejemplo-rag","justificacion","pregunta","objetivos",
              "hipotesis","que-la-pone-en-cuestion","matriz-q","dialogo-base","categorias","agencia-sin-imputacion",
              "por-que-no-responde","quien-responde","infortunio-autoridad","infortunio-prefiguracion","protesis",
              "atrofia-del-juicio","metodologia","arquitectura","caso-de-prueba","cronograma","capitulos","cierre"]
