@@ -811,3 +811,12 @@ html.suave { scroll-behavior: smooth; }
   #que-la-pone-en-cuestion .vx-edges line, #que-la-pone-en-cuestion .vx-edges polyline { stroke-dasharray: none; stroke-dashoffset: 0; }
   #que-la-pone-en-cuestion .dato-movil { display: none; }
 }
+
+
+/* Selector PC: presentación corta */
+.selector-pc { display: inline-flex; align-items: center; gap: .4rem; margin-left: .9rem; font-weight: 700; font-size: .82rem; letter-spacing: .04em; text-decoration: none !important; border: 0 !important; color: inherit; opacity: .92; }
+.selector-pc .pista { display: inline-block; width: 2.1rem; height: 1.1rem; border-radius: 1rem; background: rgba(255,255,255,.28); position: relative; transition: background .2s; }
+.selector-pc .perilla { position: absolute; top: .14rem; left: .16rem; width: .82rem; height: .82rem; border-radius: 50%; background: #FCFBF8; transition: left .2s; }
+.selector-pc[aria-checked="true"] .pista { background: #CFBA97; }
+.selector-pc[aria-checked="true"] .perilla { left: 1.12rem; }
+.selector-pc:hover { opacity: 1; }
