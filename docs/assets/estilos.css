@@ -587,7 +587,7 @@ html.suave { scroll-behavior: smooth; }
 .criterio-contraste { padding: .95rem 1.1rem; font-weight: 700; color: var(--tinta); background: var(--amarillo); }
 .alcance { font-style: italic; color: var(--v2); }
 #caso-de-prueba .dato { font: 400 4.8rem/1 var(--titular); letter-spacing: -.07em; }
-#pregunta .q-gen { background: linear-gradient(90deg,rgba(48,73,88,.98) 25%,rgba(48,73,88,.86)), url("corpus-0215.jpg") center 55% / cover; border-left: .34rem solid #B0936F; padding: 1.2rem 1.4rem; }
+#pregunta .q-gen { background: var(--v-osc); border-left: .34rem solid #B0936F; padding: 1.2rem 1.4rem; }
 #cierre .resp { border-left: .35rem solid var(--amarillo); }
 .mapa-inv { border-radius: .12rem; }
 @media screen and (max-width: 899.98px) {
@@ -773,3 +773,7 @@ html.suave { scroll-behavior: smooth; }
 .campo-declara { margin-top: 1rem; padding: .7rem 1rem; background: var(--v6); border-left: .32rem solid #A7804B; font-size: .92rem; color: var(--tinta); }
 .distincion { margin-top: 1.1rem; font-size: 1.02rem; border-left: .34rem solid #B0936F; }
 .sin-imagen { padding: 2.2rem 1.4rem; background: var(--v6); border: 1px dashed var(--v3); color: var(--tinta); font-size: .98rem; line-height: 1.4; }
+
+.caso-texto { padding: 1.4rem 1.5rem; background: var(--v6); border-left: .32rem solid #A7804B; }
+.caso-texto h3 { font: 400 1.52rem/1.18 var(--titular); color: var(--v-osc); margin-bottom: .4rem; }
+.caso-texto p { font-size: 1.05rem; line-height: 1.4; }
