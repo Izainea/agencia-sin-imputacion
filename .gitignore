@@ -1,0 +1,19 @@
+# Temporales
+__pycache__/
+*.pyc
+~$*
+.DS_Store
+Thumbs.db
+# Registro de prompts: queda solo en la máquina del autor (decisión del 5 de diciembre de 2026)
+prompts/registro_prompts.md
+# Script de la presentación: cita literalmente una evaluación privada
+herramientas/presentacion_coloquio.js
+# Imágenes del corpus: nunca se publican
+docs/assets/corpus-*.jpg
+docs/assets/corpus-*.png
+# Imágenes que la página no usa
+docs/assets/archivo.jpg
+docs/assets/cordillera.jpg
+docs/assets/lectura.jpg
+docs/assets/portada-tesis.png
+docs/assets/cierre-tesis.png
