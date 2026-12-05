@@ -65,17 +65,18 @@ def make_diagrams():
     d.route((303,143),(347,143));d.route((652,143),(695,143))
     d.box("",0,294,1000,96,"Lo que busca determinar la tesis","Qué criterios pueden gobernar el razonamiento de un modelo y dónde comienza la exigencia de un sujeto imputable.","navy",21,18)
     ds["planteamiento"]=d
-    d=Diagram("Dónde se juzga una interpretación")
-    d.stack("res",0,10,315,268,"Resultado · comprobar",[
+    d=Diagram("Validar es una sola cosa con tres condiciones")
+    d.stack("res",0,10,315,268,"1 · Comprobar el resultado",[
         ("Objeto de juicio","El contenido de la afirmación."),
         ("Pregunta","¿Contra qué podría comprobarse?","paper")])
-    d.stack("proc",342,10,315,268,"Proceso · establecer",[
-        ("Evidencia","Indicios, decisiones de análisis y razones que los vinculan."),
+    d.stack("proc",342,10,315,268,"2 · Establecer el proceso",[
+        ("Evidencia","Indicios, decisiones y razones que los vinculan."),
         ("Operación del auditor","Juzgar si el paso se justifica en la traza.","paper")])
-    d.stack("autor",684,10,316,268,"Afirmación · responder",[
+    d.stack("autor",684,10,316,268,"3 · Responder por lo afirmado",[
         ("Posición","El investigador sostiene o revisa su lectura."),
         ("Instancia crítica","Una comunidad puede pedirle razones.","paper")])
-    d.note("En las tareas interpretativas","Cuando falta una respuesta previa que sirva como patrón, cobran peso la justificación del proceso y la posición de quien afirma.",299,90)
+    d.edge(315,144,340,144);d.edge(657,144,682,144)
+    d.note("Tres condiciones de un mismo concepto","Las dos primeras no se sostienen sin la tercera. Un modelo solo no valida.",299,90)
     ds["tres-condiciones"]=d
     d=Diagram("Cómo se articulan los objetivos")
     d.stack("base",0,9,340,301,"Reconstrucción · objetivos 1 a 3",[
@@ -91,21 +92,20 @@ def make_diagrams():
     d.edge(340,158,375,158);d.edge(698,158,731,158)
     d.note("Qué pasa de una etapa a la siguiente","Las categorías filosóficas orientan la tipología. El caso permite discutir qué responsabilidades debe conservar el investigador.")
     ds["objetivos"]=d
-    d=Diagram("Hipótesis de investigación")
-    d.box("",0,0,1000,116,
-          "En las tareas de interpretación, la tradición metodológica cualitativa ofrece criterios para evaluar el razonamiento de un modelo de lenguaje.",
-          "El modelo podrá satisfacerlos con mayor estabilidad cuanto más pueda juzgarse su cumplimiento a partir del registro del análisis, y con menor estabilidad cuanto más dependan del juicio situado de alguien capaz de responder por la interpretación.",
-          "navy",19,18.5)
-    d.stack("orden",0,123,623,125,"Antes del experimento · clasificar",[
-        ("Tradición cualitativa → prueba del auditor","Terceros ordenan los criterios según lo que hace falta para juzgar su cumplimiento.")])
-    d.stack("medir",0,266,623,137,"Durante el experimento · evaluar",[
-        ("Trazas del subcorpus → evaluación independiente","Otros evaluadores examinan el cumplimiento de cada criterio en una serie de interpretaciones.","planned")])
-    d.stack("contrastar",681,123,319,280,"Cruce entre orden y cumplimiento",[
-        ("Registro","Basta la traza. Mayor estabilidad esperada."),
-        ("Relación","Se requiere contraste independiente.","paper"),
-        ("Posición","Se requiere juicio situado. Menor estabilidad esperada.")])
-    d.route((623,184),(649,184),(649,198),(679,198))
-    d.route((623,334),(649,334),(649,324),(679,324))
+    d=Diagram("La hipótesis en dos partes")
+    d.box("",0,0,490,112,"1 · De dónde salen los criterios","La tradición cualitativa da criterios para evaluar el razonamiento de un modelo.","navy",19,16.5)
+    d.box("",510,0,490,112,"2 · Qué ocurrirá al aplicarlos","Más estables si se juzgan desde el registro. Menos estables si piden juicio situado.","navy",19,16.5)
+    d.stack("orden",0,128,300,275,"Antes · ordenar",[
+        ("Prueba del auditor","¿Basta el registro para juzgar el paso?"),
+        ("Lo hacen terceros","Antes de mirar los resultados.","paper")])
+    d.stack("medir",350,128,300,275,"Durante · medir",[
+        ("Serie de casos","Cada criterio se examina en varias interpretaciones.","planned"),
+        ("Evaluadores independientes","No juzga solo el autor.","paper")])
+    d.stack("esperado",700,128,300,275,"Lo que se espera",[
+        ("Registro","Basta la traza. Más estable."),
+        ("Relación","Pide contraste independiente.","paper"),
+        ("Posición","Pide juicio situado. Menos estable.")])
+    d.edge(300,265,348,265);d.edge(650,265,698,265)
     ds["hipotesis"]=d
     d=Diagram("Qué exige la imputabilidad")
     d.stack("salida",0,16,230,260,"Salida del modelo",[
@@ -193,6 +193,53 @@ def make_diagrams():
         d.edge(629,cy,669,cy)
     d.note("Qué debilitaría la hipótesis","El gradiente se debilita si los evaluadores encuentran estabilidad comparable en posición y registro. La coincidencia entre familias de modelos aporta evidencia débil.")
     ds["caso-de-prueba"]=d
+    d=Diagram("El ciclo del dato pone a prueba la hipótesis")
+    for i,(head,body,skin) in enumerate([
+        ("Dato","Una imagen del corpus.","ice"),
+        ("Configuración","El modelo describe, categoriza y deja un memo.","paper"),
+        ("Registro","La traza guarda cada paso.","ice"),
+        ("Auditoría","¿La categoría se justifica en la traza?","paper"),
+        ("Juicio situado","¿Es un decomiso? Procedencia y contexto.","planned")]):
+        d.box("",i*206,8,176,118,head,body,skin,19,15)
+        if i: d.edge(i*206-30,67,i*206-2,67)
+    d.route((912,126),(912,172),(88,172),(88,128))
+    d.box("",300,150,400,44,"El investigador acepta, corrige o rechaza","","paper",16,14,True)
+    d.box("",0,215,490,84,"Lo que se mide","La estabilidad de cada criterio en una serie de casos.","ice",19,15.5)
+    d.box("",510,215,490,84,"La hipótesis se debilita si","evaluadores independientes hallan igual estabilidad en los dos extremos.","planned",19,15.5)
+    d.edge(490,257,508,257)
+    d.box("",0,318,1000,88,"Producir una interpretación y responder por ella son capacidades distintas.","La primera se contrasta en el experimento. La segunda pide un argumento sobre la imputabilidad.","navy",19,16.5)
+    ds["que-la-pone-en-cuestion"]=d
+    d=Diagram("La agencia sin imputación es un arco que no se cierra")
+    d.stack("pre",0,8,300,190,"Mímesis I · Prefiguración",[
+        ("Qué es","El mundo previo desde el que se narra."),
+        ("En el modelo","Le es ajena. Su corpus es de otros.","paper")])
+    d.stack("conf",350,8,300,190,"Mímesis II · Configuración",[
+        ("Qué es","Ordenar, describir, tramar."),
+        ("En el modelo","La habita con gran competencia.","paper")])
+    d.stack("ref",700,8,300,190,"Mímesis III · Refiguración",[
+        ("Qué es","El lector cruza lo configurado con su mundo."),
+        ("Aquí","El lector existe. Es el investigador.","paper")])
+    d.edge(300,103,348,103);d.edge(650,103,698,103)
+    d.box("",700,222,300,74,"Lo leído vuelve","a quien configuró, para que responda.","paper",18,15)
+    d.box("",350,222,300,74,"Imputable es","quien lo recibe y se reconoce en ello.","ice",18,15)
+    d.box("",0,222,300,74,"Al modelo","no le vuelve nada.","planned",18,15)
+    d.edge(850,198,850,220);d.edge(700,259,652,259);d.edge(350,259,302,259)
+    d.box("",0,318,1000,88,"Agencia sin imputación","Un agente configura y actúa con consecuencias, pero no puede ser tenido por autor. El arco lo cierra el investigador.","navy",20,16.5)
+    ds["agencia-sin-imputacion"]=d
+    d=Diagram("La tesis en seis capítulos")
+    caps=[("1 · Del bloqueo ontológico a la validación","No comprender no impide valer. Las tres condiciones.","ice"),
+          ("2 · Configurar sin refigurar","Triple mímesis, imputabilidad y agencia sin imputación.","paper"),
+          ("3 · Infortunios de autoridad epistémica","El acto del modelo, con Austin, Habermas y Floridi.","ice"),
+          ("4 · Criterios sin sujeto","La tipología y la prueba del auditor.","paper"),
+          ("5 · El andamiaje a prueba","Prototipo, corpus y tres contrastes.","ice"),
+          ("6 · La prótesis hermenéutica","El concepto y sus condiciones.","navy")]
+    for i,(head,body,skin) in enumerate(caps):
+        d.box("",(i%3)*350,8+(i//3)*162,300,130,head,body,skin,18,15)
+    d.edge(300,73,348,73);d.edge(650,73,698,73)
+    d.route((850,138),(850,154),(150,154),(150,168))
+    d.edge(300,235,348,235);d.edge(650,235,698,235)
+    d.note("Una cadena","Cada capítulo resuelve una tensión que es condición del siguiente. Los tres primeros parten de un artículo ya escrito.",322,82)
+    ds["capitulos"]=d
     return ds
 
 
@@ -353,7 +400,7 @@ def rewrite_pptx(source, target, ids):
 SLIDE_IDS = ["portada","planteamiento","tres-condiciones","justificacion","pregunta","objetivos",
              "hipotesis","que-la-pone-en-cuestion","matriz-q","dialogo-base","categorias","agencia-sin-imputacion",
              "por-que-no-responde","quien-responde","infortunio-autoridad","infortunio-prefiguracion","protesis",
-             "atrofia-del-juicio","metodologia","arquitectura","caso-de-prueba","cronograma","cierre"]
+             "atrofia-del-juicio","metodologia","arquitectura","caso-de-prueba","cronograma","capitulos","cierre"]
 
 
 if __name__=="__main__":
